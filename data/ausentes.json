@@ -1,0 +1,12 @@
+{
+ "blocos_zerados": {
+  "IM": 183,
+  "S": 194,
+  "C": 267,
+  "BI": 105
+ },
+ "n_registros": 1205,
+ "horas_ia_media_bloco_IM_zerado": 2.6721311475409837,
+ "horas_ia_media_demais": 18.15655577299413,
+ "n_bloco_IM_zerado": 183
+}

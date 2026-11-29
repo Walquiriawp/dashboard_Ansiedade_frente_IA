@@ -1,0 +1,25 @@
+{
+ "ari": 0.8967089932162703,
+ "kruskal_estatistica": 40.68691829591551,
+ "kruskal_p": 1.4620019410417695e-09,
+ "grupos": [
+  {
+   "g9": "Maior engajamento",
+   "n": 434,
+   "A_media": 2.4223502304147466,
+   "pct_alta": 22.350230414746544
+  },
+  {
+   "g9": "Engajamento intermediário",
+   "n": 568,
+   "A_media": 2.6047535211267605,
+   "pct_alta": 28.345070422535212
+  },
+  {
+   "g9": "Menor engajamento",
+   "n": 144,
+   "A_media": 2.973611111111111,
+   "pct_alta": 46.52777777777778
+  }
+ ]
+}

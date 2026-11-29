@@ -1,0 +1,1147 @@
+user_id,L,RE,R,SG,CM,A,IM,S,C,BI,classe,Country,perfil_k2,perfil_k3,perfil_k4,perfil_k5,perfil_k6
+1,4.0,3.1666666666666665,2.6666666666666665,4.0,2.75,2.6,3.0,3.0,4.0,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+2,3.4,3.3333333333333335,4.166666666666667,4.2,4.0,3.6,4.0,4.0,3.6,3.6,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 4
+3,3.8,4.5,4.166666666666667,5.0,3.5,1.4,3.5,3.6,3.4,3.2,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+4,4.6,4.166666666666667,4.5,3.6,3.25,2.2,4.0,4.0,3.6,3.75,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+5,4.2,3.6666666666666665,3.3333333333333335,3.4,3.25,2.0,3.25,3.2,3.4,3.8,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+6,3.8,2.6666666666666665,2.6666666666666665,3.6,3.5,2.8,3.0,3.2,3.0,3.5,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+7,3.8,3.583333333333333,3.0833333333333335,3.9,3.75,2.0,3.6666666666666665,3.658333333333333,3.6,3.5,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 4
+8,4.6,3.8333333333333335,4.5,4.2,4.5,1.8,3.5,3.25,4.2,4.4,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 1,Perfil 1
+9,5.0,5.0,4.666666666666667,5.0,4.5,2.0,3.5,4.2,4.0,4.6,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+10,4.699999999999999,4.25,4.0,3.9000000000000004,3.75,2.0,4.0,3.5,3.2333333333333334,3.5,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+11,4.699999999999999,4.833333333333334,4.583333333333334,4.9,3.875,3.2,2.0,2.6,3.8,3.5,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+12,4.300000000000001,4.666666666666667,4.166666666666666,4.1,4.5,2.8,4.25,3.666666666666667,4.1,4.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+13,4.5,3.833333333333333,4.166666666666666,3.4,3.375,2.0,3.0,3.6,3.8,3.7,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+14,4.8,4.833333333333333,4.5,4.0,4.75,2.6,3.75,3.6,4.4,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+15,4.4,5.0,4.333333333333333,3.8,4.5,3.2,4.0,3.3333333333333335,3.6,4.25,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+16,4.2,4.333333333333333,5.0,5.0,5.0,1.8,4.0,5.0,3.5,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+17,4.4,4.166666666666667,3.5,4.2,4.0,1.2,4.0,3.4,3.8,4.2,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+18,3.4,3.8333333333333335,3.5,3.4,3.0,1.6,2.75,3.6,2.8,3.8,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+19,4.0,3.6666666666666665,3.6666666666666665,4.0,4.0,2.6,4.0,3.8,3.2,3.2,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+20,4.6,4.666666666666667,4.5,4.6,4.25,2.0,4.333333333333333,4.0,4.6,4.2,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+21,4.8,4.166666666666667,4.333333333333333,4.8,4.75,1.2,4.5,4.4,4.75,4.4,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+22,3.8,3.1666666666666665,3.8333333333333335,3.6,2.75,3.2,3.75,4.0,3.8,3.2,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+23,3.4,5.0,4.333333333333333,2.6,5.0,1.8,4.0,3.4,2.6,5.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+24,5.0,4.166666666666667,4.0,5.0,4.5,4.0,3.0,3.2,3.6,3.6,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+25,3.8,4.0,3.0,3.2,3.0,2.0,4.0,4.0,3.25,3.3333333333333335,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+26,3.8,3.6666666666666665,3.8333333333333335,4.0,3.5,2.8,3.75,3.4,3.8,3.4,Média,SK,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 4
+27,4.1,3.833333333333333,4.25,3.3,3.75,2.5,4.333333333333333,3.75,4.25,4.6,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+28,3.8,4.0,3.1666666666666665,4.0,4.0,2.4,3.25,4.0,4.0,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+29,3.9,4.083333333333334,3.833333333333333,4.2,4.0,4.0,4.25,4.4,4.3,4.1,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+30,4.0,3.3333333333333335,3.3333333333333335,3.8,3.0,3.0,3.5,3.6,3.8,3.6,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+31,4.1,4.416666666666667,4.083333333333333,3.7,4.125,1.9,3.708333333333333,3.65,3.7,4.4,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+32,4.2,3.6666666666666665,3.5,4.4,1.75,1.0,3.75,2.6,3.8,4.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+33,4.4,4.0,3.6666666666666665,4.0,4.5,2.4,4.25,3.8,4.6,4.25,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 6
+34,4.6,4.0,4.0,4.0,4.0,4.0,5.0,5.0,5.0,5.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+35,3.4,3.5,3.6666666666666665,3.8,3.25,3.4,3.0,3.0,2.8,3.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+36,4.2,4.0,3.8333333333333335,4.2,4.0,2.0,4.5,4.0,4.0,3.8,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+37,3.8,3.1666666666666665,2.8333333333333335,2.4,2.0,3.0,3.0,2.6666666666666665,3.6,2.8,Média,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+38,4.8,3.5,2.8333333333333335,3.8,3.0,3.2,3.6666666666666665,3.658333333333333,3.6,3.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+39,3.9,4.083333333333334,3.4166666666666665,3.8,3.5,2.3,3.875,3.833333333333333,3.7,3.4000000000000004,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+40,3.4,3.6666666666666665,4.333333333333333,4.2,3.5,1.4,4.333333333333333,4.0,3.8,4.4,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+41,3.9000000000000004,3.75,3.5,3.8,3.5,1.5,5.0,3.0,3.6,3.75,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+42,3.2,3.3333333333333335,3.5,3.8,3.5,2.2,2.75,3.6,3.6,3.6,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+43,3.6,3.6666666666666665,3.6666666666666665,3.8,2.75,2.6,3.0,3.0,3.0,2.8,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+44,4.4,4.5,4.166666666666667,4.0,4.75,1.0,3.0,3.8,3.4,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+45,4.8,4.833333333333333,3.6666666666666665,4.8,3.5,1.6,3.0,2.8,3.2,3.8,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+46,4.8,4.833333333333333,4.833333333333333,4.4,5.0,2.6,4.0,3.6,3.8,5.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+47,4.2,4.25,4.25,4.4,4.125,2.5,2.875,3.0,4.0,2.8,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+48,3.2,3.3333333333333335,4.0,3.8,3.25,2.0,3.25,3.8,3.6,3.4,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+49,3.7,3.916666666666667,4.0,4.1,4.0,2.7,2.833333333333333,3.4000000000000004,3.5,4.1,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+50,4.6,3.5,3.8333333333333335,3.4,4.25,1.2,4.0,5.0,5.0,3.5,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+51,4.6,4.333333333333333,4.0,5.0,4.5,1.6,5.0,4.0,3.6,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+52,4.8,3.5,4.0,4.2,4.0,1.0,4.0,4.333333333333333,4.5,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+53,4.0,3.8333333333333335,2.8333333333333335,3.6,3.0,1.0,3.25,4.0,3.6,4.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+54,4.6,4.666666666666667,4.333333333333333,4.0,4.0,2.0,3.75,3.6,4.0,4.8,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+55,5.0,4.166666666666667,4.333333333333333,4.0,3.5,2.4,4.0,4.0,3.6,3.6666666666666665,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+56,3.5999999999999996,3.083333333333333,4.25,3.8000000000000003,4.75,2.6,5.0,5.0,3.6666666666666665,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+57,5.0,4.5,4.166666666666667,4.2,3.25,2.0,2.75,3.0,3.0,3.4,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+58,4.9,4.416666666666666,3.583333333333333,4.300000000000001,3.125,2.5,2.75,3.0,2.3,3.5,Média,SK,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+59,3.0,3.0,3.6666666666666665,2.8,3.25,4.5,3.0,2.0,3.0,2.5,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+60,3.6,3.5,3.0,3.8,4.0,2.4,1.5,1.0,2.0,2.8,Média,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+61,4.6,4.166666666666667,3.8333333333333335,3.8,3.0,1.8,4.0,3.3333333333333335,4.0,4.25,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+62,4.8,4.0,4.833333333333333,4.6,5.0,2.2,3.5,4.2,3.8,4.4,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+63,4.2,4.083333333333333,3.916666666666667,3.3,4.0,3.3,2.75,3.658333333333333,3.6,4.3,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+64,3.0,2.75,2.5833333333333335,2.7,2.375,1.4,2.6666666666666665,2.25,2.7,2.5,Baixa,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+65,3.4,2.5,3.0,3.6,2.25,3.6,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+66,3.6,4.0,3.8333333333333335,3.4,4.5,3.4,3.3333333333333335,3.658333333333333,3.5,3.6666666666666665,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 3,Perfil 4
+67,2.8,3.6666666666666665,3.5,3.6,4.0,2.6,3.25,3.75,3.8,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+68,3.4,3.1666666666666665,2.8333333333333335,3.0,2.75,3.0,2.3333333333333335,2.2,3.2,2.8,Média,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+69,4.0,4.333333333333333,4.0,4.0,3.25,2.0,2.0,3.658333333333333,3.0,3.75,Baixa,SK,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+70,5.0,5.0,4.0,4.2,4.5,2.6,3.25,3.4,2.6,4.8,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+71,5.0,4.5,5.0,5.0,5.0,2.0,5.0,2.8,1.0,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+72,4.0,4.166666666666667,4.666666666666667,4.0,4.0,3.0,3.25,3.8,3.8,3.6,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 2
+73,3.6,4.0,4.0,4.0,4.0,2.4,3.0,2.0,4.0,2.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+74,4.0,4.166666666666667,3.6666666666666665,4.6,3.25,1.8,3.6666666666666665,3.658333333333333,3.0,4.0,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+75,4.0,4.333333333333333,4.166666666666667,3.6,5.0,2.0,4.0,4.2,3.25,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+76,3.0,3.5,3.6666666666666665,4.2,3.0,3.2,3.0,3.4,3.4,3.25,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+77,4.6,4.166666666666667,4.5,4.6,4.0,3.8,4.0,4.0,4.25,4.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+78,4.300000000000001,4.5,4.0,4.5,4.0,1.4,3.9166666666666665,4.0,3.875,3.9333333333333336,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+79,4.4,3.0,3.1666666666666665,2.8,3.25,2.0,3.0,3.0,3.2,2.6,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+80,3.6,3.8333333333333335,3.6666666666666665,3.8,3.25,3.0,2.75,3.4,2.4,4.2,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+81,4.0,4.0,3.5,4.0,3.25,2.2,3.75,4.0,3.6,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+82,3.6,3.3333333333333335,3.6666666666666665,4.4,5.0,2.2,4.0,3.8,3.75,3.8,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+83,5.0,4.666666666666667,4.5,4.0,4.0,2.4,3.5,4.0,4.0,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+84,3.4,3.25,3.833333333333333,1.7000000000000002,3.125,2.5,3.25,2.0,3.1,2.95,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+85,4.0,4.166666666666667,3.0,4.2,3.25,2.0,3.6666666666666665,3.658333333333333,3.6,3.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+86,3.6,3.1666666666666665,3.5,4.0,3.75,2.2,3.5,3.8,3.2,3.4,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+87,4.0,3.0,3.0,3.0,3.0,3.0,4.0,2.4,3.0,2.4,Média,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+88,3.0,3.0,3.0,3.0,3.0,3.0,3.6666666666666665,3.658333333333333,3.6,3.5,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+89,3.4,3.6666666666666665,3.3333333333333335,4.0,3.5,2.8,3.6666666666666665,3.658333333333333,3.6,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+90,3.8,4.0,4.166666666666667,3.8,4.0,2.8,3.0,3.5,4.0,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+91,4.0,4.5,2.8333333333333335,3.4,3.0,1.6,2.0,2.8,3.5,3.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+92,4.2,4.5,4.5,4.3,4.75,2.1,3.875,4.15,3.7,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+93,3.7,3.5833333333333335,3.166666666666667,3.6,3.0,2.8,3.125,3.658333333333333,3.083333333333333,3.125,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+94,4.1,4.166666666666667,4.083333333333333,4.3,4.25,4.2,4.0,4.0,3.7,4.1,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+95,3.8,4.0,3.5,3.8,3.5,2.4,3.25,3.5,3.4,3.6,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+96,3.9,3.833333333333333,3.3333333333333335,3.9,3.5,2.4000000000000004,2.6666666666666665,3.3,3.5,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+97,4.2,3.5,3.8333333333333335,3.4,3.25,2.6,3.5,3.0,3.2,3.75,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+98,3.8,3.6666666666666665,3.6666666666666665,4.0,3.25,3.2,2.0,4.0,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+99,5.0,4.5,4.333333333333333,4.4,5.0,2.2,4.75,4.8,5.0,4.6,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+100,4.0,3.75,3.3333333333333335,3.7,2.5,2.6,2.75,2.6,2.7,3.7,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+101,3.4,3.8333333333333335,2.8333333333333335,3.8,2.5,2.0,2.0,3.2,3.6,3.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+102,3.2,2.8333333333333335,3.1666666666666665,3.2,3.25,3.6,2.5,2.8,3.0,2.4,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+103,3.8,3.583333333333333,4.333333333333333,4.2,4.25,3.1,4.5,3.9,3.9,3.8,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+104,3.6,3.5,4.0,4.2,4.0,2.6,3.5,3.2,3.0,3.2,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+105,4.4,4.333333333333333,3.6666666666666665,4.0,2.75,1.8,4.0,3.3333333333333335,3.6,3.5,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+106,4.0,4.166666666666667,3.6666666666666665,4.2,3.25,2.4,3.25,3.5,3.6,4.333333333333333,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+107,4.0,4.166666666666667,4.166666666666667,3.2,3.75,3.0,4.5,4.5,4.0,4.666666666666667,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+108,3.8,3.8333333333333335,3.8333333333333335,3.2,3.5,2.0,3.0,3.25,3.6,4.4,Baixa,SK,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+109,2.6,3.6666666666666665,3.6666666666666665,4.8,3.5,1.2,3.6666666666666665,4.0,3.6,4.0,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+110,3.0,2.8333333333333335,3.0,3.6,2.25,4.4,1.6666666666666667,2.6,3.6,4.0,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 3,Perfil 3
+111,4.0,3.6666666666666665,3.6666666666666665,4.0,3.25,2.2,2.0,3.6,4.0,3.4,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+112,3.4,3.8333333333333335,4.166666666666667,4.2,3.5,1.8,4.0,3.8,4.4,3.4,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+113,3.6,3.5,3.6666666666666665,4.0,3.5,3.0,3.6666666666666665,3.658333333333333,3.6,3.5,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+114,4.300000000000001,3.916666666666667,4.25,4.5,4.25,2.3,3.3333333333333335,4.0,4.0,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+115,3.8,3.8333333333333335,3.6666666666666665,2.8,3.25,3.6,3.6666666666666665,3.658333333333333,3.6,3.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+116,4.4,4.5,4.666666666666667,4.6,4.75,1.6,4.25,4.4,4.0,4.8,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+117,4.1,4.75,4.083333333333334,3.9000000000000004,4.5,2.1,3.25,3.5,3.7,3.7,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+118,3.9,3.916666666666667,3.75,3.7,3.625,2.4,4.125,4.300000000000001,2.7,4.1,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+119,4.0,3.6666666666666665,4.0,3.8,2.25,2.2,4.0,3.3333333333333335,3.6,4.0,Média,SK,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+120,5.0,5.0,5.0,5.0,5.0,3.0,5.0,5.0,4.0,5.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+121,4.6,4.0,3.8333333333333335,3.4,3.25,2.0,3.6666666666666665,4.0,3.6,3.75,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+122,4.2,3.5,4.333333333333333,3.8,3.5,3.4,3.5,3.5,3.75,4.0,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 4
+123,4.8,3.8333333333333335,5.0,3.2,5.0,3.6,3.5,3.5,3.25,4.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+124,4.8,4.416666666666666,4.333333333333333,4.1,4.0,1.5,4.125,3.9,4.0,4.1,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+125,3.6,3.3333333333333335,3.3333333333333335,2.8,2.75,4.4,3.6666666666666665,4.0,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+126,4.6,4.833333333333333,4.0,4.4,4.5,1.4,3.6666666666666665,3.658333333333333,4.0,4.4,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+127,3.4,3.5,3.5,4.0,3.0,3.0,3.6666666666666665,3.658333333333333,3.6,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+128,4.300000000000001,4.333333333333333,4.583333333333334,4.5,4.75,2.1,3.9166666666666665,4.416666666666666,4.125,4.8,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+129,4.4,3.3333333333333335,3.1666666666666665,3.8,3.0,2.4,3.75,3.25,3.2,3.6,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+130,3.4,3.6666666666666665,3.0,2.8,3.25,2.0,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+131,3.2,3.0,2.8333333333333335,3.6,1.5,2.4,3.0,3.75,3.4,1.6,Média,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+132,4.8,3.8333333333333335,4.0,5.0,3.25,4.2,3.0,3.0,4.0,3.25,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+133,3.4,3.6666666666666665,3.0,4.2,2.0,2.0,2.5,2.8,3.0,3.2,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+134,3.8,3.6666666666666665,3.0,3.6,2.75,3.4,2.0,3.5,2.0,2.3333333333333335,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+135,3.4,4.0,4.0,4.0,4.0,2.0,4.0,4.0,4.0,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+136,3.2,2.6666666666666665,3.6666666666666665,3.2,3.25,3.0,3.5,4.0,4.0,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+137,3.6,3.5,3.3333333333333335,3.4,4.0,2.8,3.6666666666666665,3.658333333333333,3.6,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+138,4.8,4.166666666666667,4.166666666666667,5.0,3.0,1.6,3.5,4.5,4.25,4.75,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+139,3.8,3.3333333333333335,3.5,4.0,3.25,2.6,3.6666666666666665,3.658333333333333,3.6,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+140,4.300000000000001,4.166666666666666,4.083333333333334,3.5999999999999996,3.875,2.1,3.75,3.6666666666666665,3.75,3.875,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+141,4.0,4.666666666666667,4.5,4.2,4.5,2.2,4.0,4.6,4.0,3.6,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+142,3.2,3.5,4.666666666666667,5.0,4.0,3.0,3.0,3.4,4.2,4.2,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 2
+143,4.0,4.166666666666667,3.8333333333333335,4.2,3.5,1.6,2.5,3.2,3.2,3.4,Baixa,SK,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+144,5.0,4.5,4.833333333333333,5.0,5.0,2.0,3.75,4.0,4.0,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+145,3.4,3.6666666666666665,3.8333333333333335,4.0,3.5,1.8,3.25,4.0,4.2,3.8,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+146,3.6,3.6666666666666665,3.5,3.6,2.5,1.0,3.0,2.4,3.0,3.2,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+147,4.0,3.5,3.1666666666666665,4.6,4.5,2.4,3.6666666666666665,5.0,4.0,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+148,4.2,3.5,3.8333333333333335,4.6,4.75,1.8,5.0,4.333333333333333,5.0,4.5,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+149,4.4,4.166666666666667,5.0,4.2,4.75,2.4,4.5,4.2,4.0,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+150,3.5999999999999996,4.333333333333334,4.75,4.8,4.625,2.9,5.0,4.333333333333333,4.2,4.5,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+151,3.4,3.3333333333333335,3.5,3.4,2.75,2.2,3.6666666666666665,3.4,4.0,3.8,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+152,3.9,4.25,4.166666666666667,4.6,4.5,1.7,4.125,3.5999999999999996,3.8,4.199999999999999,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+153,3.6,2.6666666666666665,3.1666666666666665,3.4,3.75,1.8,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+154,3.4,3.3333333333333335,3.3333333333333335,3.8,3.0,3.0,4.0,3.658333333333333,3.6,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+155,3.4,3.75,3.416666666666667,3.4,3.875,2.7,3.5,3.3,3.5,3.5,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+156,3.8,5.0,3.6666666666666665,4.6,4.0,1.8,4.333333333333333,3.25,4.0,4.5,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+157,2.8,2.25,3.4166666666666665,2.9,3.25,3.9,3.125,3.0999999999999996,3.3,2.3,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+158,3.8,3.5,3.1666666666666665,3.2,2.75,4.0,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+159,4.5,4.5,4.416666666666667,4.300000000000001,4.625,2.2,3.875,3.5,3.3,4.5,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+160,3.2,3.5,2.8333333333333335,4.4,3.0,2.6,3.0,4.5,3.6,3.25,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+161,3.6,3.5,3.1666666666666665,3.4,3.25,2.2,4.0,3.3333333333333335,2.0,3.8,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+162,5.0,4.5,4.333333333333333,4.2,4.25,3.2,3.75,3.6,3.8,4.2,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+163,4.4,5.0,4.666666666666667,5.0,5.0,2.4,4.0,4.0,4.25,4.2,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+164,4.8,3.3333333333333335,4.333333333333333,4.2,5.0,1.4,4.0,4.5,4.666666666666667,4.8,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+165,3.8,3.8333333333333335,3.3333333333333335,3.8,2.75,3.2,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+166,5.0,4.166666666666667,3.3333333333333335,3.8,3.0,1.4,3.5,2.8,3.0,3.0,Baixa,SK,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+167,4.2,4.5,5.0,4.4,5.0,1.8,3.75,3.5,4.2,3.8,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+168,3.4,3.5,3.0,3.0,2.75,2.0,3.5,3.8,4.0,3.4,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+169,4.4,4.333333333333333,4.0,3.8,3.0,2.6,3.25,3.4,3.2,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+170,3.6,3.5,3.5,3.6,3.5,2.8,4.0,3.6,3.2,3.6,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+171,4.0,3.6666666666666665,4.5,3.0,2.75,4.0,3.3333333333333335,4.0,4.0,2.6,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+172,4.2,3.333333333333333,3.833333333333333,2.9,3.5,2.2,3.625,3.4000000000000004,3.3,3.7,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+173,3.4,2.6666666666666665,2.6666666666666665,3.6,2.0,3.2,3.0,3.0,3.0,3.0,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+174,3.4000000000000004,2.3333333333333335,3.25,2.5,2.0,3.4000000000000004,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+175,3.8,3.0,3.8333333333333335,4.0,3.75,2.8,3.6666666666666665,3.5,3.0,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+176,2.8,2.0,1.8333333333333333,2.4,2.0,4.2,3.25,1.6666666666666667,3.6,2.6,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+177,2.8,3.1666666666666665,3.3333333333333335,3.0,3.0,2.6,2.3333333333333335,3.658333333333333,3.6,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+178,4.8,4.833333333333333,4.666666666666667,5.0,4.5,1.6,3.75,3.6,3.8,4.8,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+179,4.2,3.6666666666666665,3.5,4.0,2.75,1.4,3.5,3.6,3.2,3.75,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+180,3.2,3.1666666666666665,3.6666666666666665,4.0,3.25,2.2,4.0,3.5,3.6,3.5,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+181,4.6,3.6666666666666665,4.0,3.6,3.5,2.6,3.25,3.2,3.6,3.4,Média,SK,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+182,4.0,4.333333333333333,4.833333333333333,4.4,5.0,3.2,4.5,4.4,3.6,5.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 6
+183,3.8,3.3333333333333335,4.0,4.2,3.5,3.6,2.5,2.0,1.6,3.8,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+184,3.6,3.8333333333333335,3.6666666666666665,3.4,4.5,3.2,4.0,3.658333333333333,3.6,4.6,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 4
+185,4.6,4.166666666666667,3.6666666666666665,3.6,4.5,1.4,3.75,4.0,4.4,4.333333333333333,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+186,4.6,4.166666666666667,4.0,3.4,4.0,1.6,3.6666666666666665,4.0,3.25,3.5,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+187,3.3,4.166666666666666,4.083333333333334,3.7,4.375,2.6,4.25,3.9,4.025,3.375,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+188,3.6,3.0,2.1666666666666665,3.2,2.25,2.8,2.0,2.5,1.6,2.6,Média,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+189,3.8,3.0,3.3333333333333335,4.0,3.5,3.8,3.0,2.5,2.5,3.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+190,4.2,4.5,4.333333333333333,2.8,4.5,4.8,4.0,3.6666666666666665,4.0,3.8,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+191,4.4,4.333333333333333,4.166666666666667,3.6,3.75,2.8,3.6666666666666665,3.658333333333333,3.6,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+192,3.2,4.0,4.0,3.6,3.5,3.6,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+193,4.0,3.8333333333333335,4.5,3.2,4.5,2.4,3.5,4.0,3.6,3.5,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+194,3.8,3.6666666666666665,3.3333333333333335,3.4,3.0,3.0,2.6666666666666665,3.658333333333333,2.0,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+195,3.6,3.6666666666666665,3.3333333333333335,2.6,2.0,3.6,3.6666666666666665,1.0,3.6,2.0,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+196,5.0,4.0,3.5,3.8,3.5,1.8,3.0,3.2,3.0,3.8,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+197,3.3,3.3333333333333335,3.916666666666667,3.2,3.625,2.5,4.25,3.3333333333333335,3.4,3.875,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+198,3.4,3.0,3.1666666666666665,3.4,2.0,3.8,1.0,3.658333333333333,3.6,1.5,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+199,3.0,2.9166666666666665,3.0833333333333335,3.5,3.0,2.5999999999999996,2.75,2.5999999999999996,3.2,2.8,Média,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+200,3.0,3.1666666666666665,3.0,4.2,4.5,2.6,3.0,3.4,2.2,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+201,4.1,4.25,4.416666666666666,4.3,4.25,2.5,2.625,3.8,4.1,4.4,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+202,5.0,4.166666666666667,4.333333333333333,3.6,4.0,1.6,4.75,5.0,4.6,5.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+203,1.0,3.6666666666666665,4.666666666666667,4.0,4.25,3.2,4.25,4.8,4.0,4.6,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 4
+204,5.0,5.0,5.0,5.0,5.0,1.4,3.5,3.8,4.2,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+205,3.6,3.0,2.0,3.0,1.0,3.2,1.25,3.658333333333333,3.6,4.0,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+206,3.8,4.25,4.083333333333333,4.2,3.875,1.2,3.125,3.875,2.9,4.3,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+207,4.6,4.0,4.25,3.7,3.5,1.9000000000000001,3.875,3.9,4.1,4.1,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+208,4.0,4.166666666666667,3.6666666666666665,3.6,4.0,1.6,3.75,3.6,3.4,4.4,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+209,4.699999999999999,4.583333333333334,4.333333333333334,4.5,4.375,1.5,3.6666666666666665,5.0,4.5,4.125,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+210,4.2,3.8333333333333335,4.083333333333334,4.2,4.375,2.3,4.0,4.1,3.7,3.9,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+211,3.6,3.5,3.3333333333333335,3.2,2.75,1.8,3.6666666666666665,4.0,3.0,3.5,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+212,5.0,4.333333333333333,3.8333333333333335,3.4,4.25,1.2,1.5,3.0,3.8,4.2,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+213,4.6,4.333333333333333,4.0,4.0,3.75,2.2,2.6666666666666665,3.5,2.5,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+214,4.4,4.166666666666667,4.666666666666667,3.4,4.5,2.2,3.75,4.0,3.4,3.4,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+215,4.0,3.5,4.833333333333333,4.0,4.75,1.8,4.0,5.0,4.5,4.2,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+216,4.0,3.1666666666666665,3.8333333333333335,3.4,1.75,3.2,1.0,1.4,1.0,1.5,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+217,4.0,4.25,4.0,4.3,3.875,1.5,2.5,2.5,3.5,3.0,Baixa,SK,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+218,4.4,4.333333333333333,3.6666666666666665,4.0,3.25,1.8,2.6666666666666665,3.658333333333333,3.5,3.4,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+219,3.6,3.5,3.6666666666666665,4.2,3.75,2.8,2.6666666666666665,3.658333333333333,3.75,3.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+220,3.2,3.6666666666666665,4.0,3.8,4.0,2.8,3.5,3.5,3.5,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 4
+221,4.5,4.25,4.5,4.699999999999999,4.625,1.8,3.791666666666667,3.5,3.8666666666666663,4.375,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+222,3.9,4.166666666666667,3.75,3.6,2.875,1.5,3.75,3.7,2.9,3.2,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+223,4.2,3.1666666666666665,2.6666666666666665,3.0,3.25,2.8,3.6666666666666665,3.658333333333333,3.6,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+224,3.6,2.416666666666667,2.416666666666667,2.8,2.625,2.3,3.875,3.9,3.55,2.7,Baixa,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 4
+225,3.8,3.3333333333333335,3.3333333333333335,3.4,3.0,3.0,3.0,3.6,4.0,3.2,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+226,3.2,3.8333333333333335,3.3333333333333335,4.0,3.0,1.8,4.0,3.658333333333333,3.6,4.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 4
+227,3.6,3.6666666666666665,3.8333333333333335,3.8,3.25,2.0,3.0,3.0,3.0,3.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+228,4.0,4.0,3.416666666666667,4.2,3.25,1.9000000000000001,5.0,3.658333333333333,3.75,3.4,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+229,3.4,3.3333333333333335,4.666666666666667,3.8,5.0,4.6,4.5,4.0,3.8,4.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+230,3.2,2.3333333333333335,2.5,2.4,3.25,2.2,2.75,2.75,3.8,3.0,Média,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+231,4.0,3.6666666666666665,3.6666666666666665,3.6,3.0,2.0,2.0,3.0,3.0,3.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+232,2.8,3.1666666666666665,2.6666666666666665,3.0,3.0,3.0,3.0,4.2,3.6,3.4,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+233,4.4,3.0,3.5,2.8,3.0,3.2,1.25,2.2,2.6,2.2,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+234,4.8,4.333333333333333,5.0,4.6,4.5,2.4,3.6666666666666665,4.0,3.25,4.5,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+235,3.0,3.0,2.3333333333333335,2.4,2.5,3.6,1.6666666666666667,1.0,1.5,4.0,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+236,4.4,4.0,4.333333333333333,4.0,4.0,4.0,4.75,4.0,4.0,4.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+237,3.6,3.5,3.5,4.4,4.0,1.6,2.3333333333333335,3.658333333333333,3.3333333333333335,3.75,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+238,4.8,3.5,4.166666666666667,3.6,3.75,2.4,3.3333333333333335,3.2,2.5,4.5,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+239,4.2,4.333333333333333,4.333333333333333,4.6,3.25,1.0,2.75,4.5,3.6,3.5,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+240,3.6,3.5,2.8333333333333335,2.4,2.25,2.8,1.3333333333333333,1.0,3.6,2.0,Média,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+241,3.8,3.6666666666666665,3.3333333333333335,3.8,1.75,1.0,3.0,3.5,3.8,2.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+242,4.0,4.333333333333333,3.1666666666666665,5.0,4.0,3.2,1.0,1.0,1.0,1.0,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+243,4.7,3.666666666666667,4.416666666666666,3.1,4.125,1.5,4.125,4.1,4.3,3.9,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+244,3.8,3.6666666666666665,3.1666666666666665,3.8,2.75,2.6,3.25,3.4,3.5,3.6666666666666665,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+245,4.8,4.166666666666667,4.166666666666667,4.2,4.0,2.0,3.75,3.8,4.0,3.6,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+246,4.0,3.5,4.333333333333333,3.8,3.5,2.2,3.75,3.8,3.4,4.2,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+247,3.8,3.5,4.166666666666667,4.2,3.5,3.6,2.0,3.0,3.0,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+248,2.9,3.166666666666667,3.333333333333333,3.3,3.0,3.0,3.0,3.0,2.6,3.0,Média,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+249,3.7,3.4166666666666665,3.583333333333333,3.7,3.5,3.9000000000000004,3.5,3.5,4.5,3.5999999999999996,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+250,4.2,3.8333333333333335,3.3333333333333335,4.0,2.5,1.2,4.0,3.8,4.25,3.0,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+251,4.0,3.5,4.166666666666667,4.2,2.5,3.2,3.25,3.6,3.6,3.2,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+252,4.2,3.8333333333333335,4.0,3.4,3.5,1.8,3.0,2.5,2.3333333333333335,4.25,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+253,4.0,4.0,3.5,3.6,3.25,2.6,3.6666666666666665,3.0,3.0,3.8,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+254,4.4,3.0,2.3333333333333335,3.4,2.25,3.2,2.25,2.3333333333333335,2.5,1.6,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+255,4.0,4.0,3.5,3.6,3.25,2.0,3.25,3.6,3.4,3.6,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+256,3.7,3.916666666666667,3.8333333333333335,3.6,3.75,3.4,4.125,3.8,4.2,3.8,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+257,4.6,3.75,4.25,4.0,4.0,2.4000000000000004,3.75,3.0,4.4,4.4,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+258,3.2,4.166666666666667,4.5,4.0,5.0,1.4,4.0,4.0,3.6,4.2,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 1,Perfil 1
+259,4.8,4.166666666666667,4.333333333333333,2.4,4.75,1.8,3.25,3.2,3.0,3.6,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+260,4.3,3.916666666666667,4.083333333333333,3.7,3.75,4.7,4.25,4.199999999999999,4.199999999999999,4.5,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+261,5.0,4.666666666666667,4.666666666666667,5.0,5.0,2.8,3.5,3.6,4.4,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+262,4.6,4.0,4.666666666666667,4.0,4.75,1.6,4.5,5.0,4.4,3.8,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+263,2.2,3.6666666666666665,4.5,5.0,4.75,1.8,4.25,4.4,4.4,4.8,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+264,4.2,4.083333333333333,4.416666666666666,4.1,4.75,2.1,3.833333333333333,3.833333333333333,3.7,4.275,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 1,Perfil 1
+265,3.8,3.916666666666667,4.166666666666666,4.5,3.625,2.4,3.25,3.5,2.5999999999999996,4.1,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+266,4.0,4.166666666666667,3.5,3.4,3.75,2.4,3.5,3.6,3.6,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+267,4.0,4.166666666666667,4.0,4.2,2.75,3.6,3.6666666666666665,3.5,4.333333333333333,4.0,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+268,3.2,3.0,3.5,3.6,3.25,3.2,3.3333333333333335,4.0,3.2,3.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+269,4.0,3.5,3.8333333333333335,3.6,3.75,2.2,2.6666666666666665,3.0,3.75,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+270,3.4,2.1666666666666665,2.3333333333333335,1.2,2.0,4.4,2.0,1.0,1.0,1.0,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+271,2.8,2.5,4.166666666666667,2.8,3.75,3.4,4.0,3.658333333333333,3.6,2.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+272,3.4,2.3333333333333335,2.0,3.0,1.0,5.0,1.0,2.6,2.8,1.0,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+273,3.2,3.8333333333333335,3.5,3.8,4.0,2.6,4.0,3.8,4.2,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 4
+274,4.2,3.6666666666666665,3.5,3.4,3.5,2.8,4.25,4.2,4.0,4.2,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 4
+275,3.8,3.5,3.5,3.4,1.0,3.6,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+276,2.4,3.0,2.8333333333333335,3.4,2.25,3.8,3.6666666666666665,3.0,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+277,4.6,4.333333333333333,3.6666666666666665,4.0,3.75,3.0,3.6666666666666665,4.0,3.0,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+278,3.2,3.1666666666666665,2.6666666666666665,4.0,3.0,3.4,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+279,3.6,4.166666666666667,4.666666666666667,3.8,4.25,1.8,3.6666666666666665,3.6666666666666665,3.75,4.8,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+280,4.2,4.333333333333333,3.8333333333333335,3.4,4.25,2.0,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+281,4.4,4.833333333333333,4.5,3.6,4.5,2.8,5.0,4.0,4.0,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+282,3.6,3.5,2.3333333333333335,3.2,2.0,3.0,3.0,3.0,3.0,3.5,Média,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+283,3.6,4.0,3.6666666666666665,4.2,4.0,4.0,4.25,4.4,4.2,4.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+284,3.8,4.333333333333333,3.5,3.6,3.25,2.6,3.6666666666666665,3.658333333333333,3.6,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+285,4.6,3.5,4.0,3.2,3.0,2.4,3.6666666666666665,3.658333333333333,3.6,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+286,3.0,3.1666666666666665,4.166666666666667,3.4,3.0,2.4,3.0,4.0,3.0,3.8,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+287,3.6,2.8333333333333335,2.8333333333333335,3.6,2.25,4.0,2.5,3.2,3.6,3.4,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+288,3.2,3.3333333333333335,4.0,3.8,3.75,2.6,4.0,4.0,4.0,4.6,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 4
+289,4.2,4.5,4.333333333333333,4.4,4.0,2.0,4.0,3.8,3.4,3.6,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+290,3.2,2.8333333333333335,2.6666666666666665,3.0,2.25,2.6,1.0,2.3333333333333335,3.6,3.2,Média,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+291,3.2,2.8333333333333335,3.0,3.0,2.5,4.4,2.5,2.4,3.4,3.2,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+292,3.6,3.8333333333333335,4.166666666666667,3.8,4.75,1.0,3.25,3.4,3.6,3.6,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+293,4.2,3.8333333333333335,3.5,4.2,3.75,2.4,3.3333333333333335,4.0,4.0,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+294,4.0,4.666666666666667,4.666666666666667,4.2,3.5,2.8,3.6666666666666665,3.658333333333333,3.0,4.4,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+295,3.0,4.166666666666667,4.5,4.4,3.25,2.6,4.25,3.8,4.0,4.25,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+296,3.0,3.0,3.3333333333333335,3.0,3.0,3.2,3.0,2.0,3.6,3.3333333333333335,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+297,4.6,4.5,3.8333333333333335,3.8,3.5,3.0,4.0,3.6,3.0,4.8,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+298,4.2,4.0,3.6666666666666665,4.6,3.0,1.4,2.0,4.0,4.0,4.25,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+299,4.6,4.5,4.0,4.2,5.0,2.6,1.75,4.0,3.0,4.5,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+300,4.4,3.8333333333333335,3.3333333333333335,3.0,3.25,2.8,3.3333333333333335,3.0,4.0,3.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+301,3.8,3.6666666666666665,4.0,3.4,3.5,3.6,3.75,3.0,4.0,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+302,4.8,4.333333333333333,4.666666666666667,4.8,4.0,2.6,3.6666666666666665,4.666666666666667,4.333333333333333,4.8,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+303,3.6,5.0,4.833333333333333,5.0,5.0,1.2,5.0,4.666666666666667,4.0,4.2,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+304,4.0,3.5,3.5,3.2,2.5,3.6,3.6666666666666665,3.0,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+305,4.0,4.0,4.333333333333333,4.2,4.5,2.2,4.666666666666667,4.0,3.6,4.8,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+306,3.4,3.8333333333333335,4.333333333333333,4.2,4.0,2.0,4.0,3.8,4.333333333333333,4.4,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+307,3.6,3.8333333333333335,3.8333333333333335,3.4,3.5,3.2,3.25,3.2,3.0,3.8,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+308,3.8,4.333333333333333,4.166666666666667,4.4,4.0,2.2,3.3333333333333335,3.2,3.6,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+309,3.2,3.6666666666666665,3.1666666666666665,3.6,3.75,1.6,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 4
+310,1.2,2.0,1.5,1.8,1.0,4.6,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+311,3.4,3.6666666666666665,3.5,4.2,3.5,3.0,3.3333333333333335,3.658333333333333,3.6,2.6666666666666665,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+312,3.0,3.5,3.0,3.6,3.5,2.6,3.0,4.0,3.6,3.6,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+313,3.6,3.5,3.5,3.8,3.25,3.0,3.3333333333333335,4.0,3.6,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+314,5.0,5.0,5.0,5.0,5.0,5.0,3.25,3.0,3.0,3.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+315,3.4,2.3333333333333335,2.3333333333333335,2.8,2.0,4.0,2.0,2.0,3.6,2.0,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+316,4.4,4.5,4.666666666666667,4.2,4.0,1.6,4.0,3.8,4.0,5.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+317,3.6,4.0,4.166666666666667,4.4,4.0,2.0,4.0,4.0,4.0,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+318,3.8,3.3333333333333335,3.3333333333333335,3.2,2.5,2.2,3.6666666666666665,3.658333333333333,3.6,3.6666666666666665,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+319,5.0,4.833333333333333,4.0,4.0,4.0,2.4,5.0,4.8,5.0,5.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+320,2.6,2.8333333333333335,3.3333333333333335,3.6,3.0,3.6,2.25,2.6666666666666665,3.0,2.6,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+321,4.4,4.0,4.666666666666667,3.8,5.0,2.4,5.0,4.0,4.4,5.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+322,3.8,5.0,4.666666666666667,3.8,4.75,2.0,3.6666666666666665,4.5,3.6,4.5,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+323,4.4,4.0,4.166666666666667,4.4,4.0,1.8,4.25,4.4,3.8,4.8,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+324,3.8,4.166666666666667,4.333333333333333,4.6,4.75,2.6,3.6666666666666665,3.658333333333333,3.6,4.25,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 2
+325,3.6,3.8333333333333335,3.8333333333333335,4.2,2.75,2.6,4.0,4.0,3.6,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+326,3.4,3.8333333333333335,3.3333333333333335,4.0,3.5,2.8,3.6666666666666665,4.0,3.25,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+327,3.8,3.8333333333333335,3.6666666666666665,3.0,3.5,3.0,2.0,3.0,4.0,3.8,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+328,3.6,3.3333333333333335,4.666666666666667,4.2,2.75,1.8,3.6666666666666665,3.3333333333333335,3.6,3.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+329,4.0,3.5,3.3333333333333335,3.6,4.0,2.6,4.0,3.658333333333333,4.0,4.2,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 4
+330,4.4,3.8333333333333335,3.3333333333333335,3.8,3.75,3.8,5.0,3.658333333333333,3.6,3.25,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+331,4.6,4.166666666666667,4.166666666666667,3.8,3.5,1.8,4.0,4.5,3.8,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+332,4.0,4.0,3.6666666666666665,3.0,3.25,2.0,4.0,3.8,4.25,3.4,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+333,4.0,3.3333333333333335,3.6666666666666665,3.6,3.75,3.4,4.0,2.6666666666666665,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+334,3.6,2.8333333333333335,3.0,3.4,3.75,4.8,3.0,3.0,4.0,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+335,3.8,3.5,3.5,4.0,3.0,3.0,3.75,4.0,3.75,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+336,3.8,4.333333333333333,3.8333333333333335,4.6,4.0,2.2,3.6666666666666665,3.658333333333333,3.6,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+337,3.6,4.666666666666667,3.8333333333333335,3.4,2.75,3.0,3.25,4.0,4.0,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+338,3.8,3.5,4.0,3.4,3.25,2.0,2.0,2.3333333333333335,3.5,3.4,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+339,3.2,4.0,3.6666666666666665,3.8,3.5,1.0,3.25,3.4,3.2,4.4,Baixa,SK,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+340,4.0,3.6666666666666665,4.0,4.0,4.0,3.0,3.0,3.0,3.0,3.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+341,3.4,2.6666666666666665,2.0,3.2,2.25,1.8,3.6666666666666665,1.0,4.2,2.6,Baixa,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+342,5.0,5.0,5.0,5.0,5.0,5.0,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+343,3.0,2.5,3.0,2.6,2.25,3.6,2.0,2.0,3.6,2.4,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+344,4.6,3.6666666666666665,4.0,3.6,3.5,2.4,4.0,4.0,3.6,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+345,4.6,4.5,4.5,4.2,4.0,3.6,4.5,4.0,4.0,4.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+346,3.6,4.0,3.8333333333333335,4.0,3.5,1.6,4.75,2.6666666666666665,3.6,4.0,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+347,1.4,2.5,3.8333333333333335,3.6,3.75,1.2,2.75,3.5,3.6,4.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+348,4.2,4.166666666666667,3.8333333333333335,4.0,3.75,1.6,4.333333333333333,4.0,4.333333333333333,5.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+349,4.2,3.0,3.6666666666666665,2.8,3.5,3.6,3.6666666666666665,3.658333333333333,3.25,3.75,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+350,4.6,4.0,4.0,4.2,3.0,2.0,3.5,3.8,4.0,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+351,4.4,3.6666666666666665,4.5,3.6,3.75,2.8,4.5,4.0,4.6,3.8,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+352,4.8,4.833333333333333,4.333333333333333,4.4,4.75,1.8,4.0,4.2,3.0,4.4,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+353,3.6,3.6666666666666665,4.333333333333333,4.0,3.5,4.6,5.0,3.3333333333333335,4.0,3.6,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+354,3.4,3.3333333333333335,3.1666666666666665,3.6,3.25,3.0,3.25,3.25,3.0,3.2,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+355,3.6,3.6666666666666665,3.5,4.0,3.0,3.0,3.6666666666666665,3.658333333333333,3.6,3.75,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+356,4.8,4.333333333333333,4.833333333333333,4.6,4.5,2.4,4.666666666666667,4.0,4.4,4.8,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+357,3.8,4.0,4.333333333333333,4.2,4.0,1.8,3.6666666666666665,5.0,4.0,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+358,2.6,2.5,3.5,4.8,3.75,1.4,3.75,3.2,3.2,3.8,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+359,3.6,3.5,3.3333333333333335,4.0,3.0,3.6,3.5,3.6,3.4,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+360,3.8,3.1666666666666665,2.6666666666666665,3.0,2.25,1.0,2.3333333333333335,3.658333333333333,3.6,2.4,Baixa,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+361,3.6,3.6666666666666665,3.6666666666666665,3.4,3.5,4.0,4.0,4.0,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+362,3.4,4.0,3.6666666666666665,3.8,3.75,3.4,4.333333333333333,3.8,3.75,3.8,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 4
+363,4.0,4.5,4.0,4.0,4.0,2.2,3.75,4.2,3.4,5.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+364,4.0,3.6666666666666665,4.333333333333333,3.6,5.0,1.4,5.0,4.666666666666667,4.0,5.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+365,3.4,3.8333333333333335,4.5,3.2,4.0,2.4,4.0,3.8,3.6,3.8,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+366,3.0,3.3333333333333335,3.3333333333333335,3.0,4.0,3.0,3.6666666666666665,3.658333333333333,3.6,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+367,2.2,3.8333333333333335,3.5,3.8,4.0,2.6,3.3333333333333335,4.0,3.2,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+368,4.2,3.6666666666666665,3.6666666666666665,3.6,3.25,2.4,4.0,3.5,4.0,3.2,Média,SK,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+369,3.8,3.8333333333333335,4.666666666666667,3.6,5.0,2.2,4.5,4.5,3.75,4.4,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+370,3.8,3.6666666666666665,3.6666666666666665,3.6,2.5,2.0,2.5,3.0,2.6,3.4,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+371,4.0,4.0,4.0,4.0,3.25,3.2,2.75,3.0,3.0,3.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+372,4.2,4.0,3.8333333333333335,3.8,3.0,1.8,3.0,3.0,3.0,3.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+373,3.6,3.5,4.166666666666667,3.2,4.75,3.4,3.6666666666666665,4.0,4.0,4.8,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+374,3.6,3.8333333333333335,2.6666666666666665,3.8,2.75,2.2,3.0,3.2,3.0,3.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+375,3.2,3.6666666666666665,3.3333333333333335,3.6,2.75,2.4,2.75,3.2,3.0,4.4,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+376,3.4,3.3333333333333335,4.0,3.8,3.25,1.6,3.6666666666666665,4.0,3.6,4.0,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+377,5.0,4.666666666666667,3.8333333333333335,4.8,4.5,3.0,3.5,3.8,3.0,5.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 6
+378,4.4,4.333333333333333,4.333333333333333,4.0,4.75,2.2,4.0,3.8,3.6,4.2,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+379,4.0,3.5,3.8333333333333335,4.0,3.0,3.0,3.6666666666666665,4.0,3.6,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 4
+380,2.6,3.6666666666666665,3.6666666666666665,2.8,3.25,2.0,3.6666666666666665,3.658333333333333,3.6,3.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+381,3.4,3.5,3.6666666666666665,4.0,3.25,2.8,3.0,3.5,3.6,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+382,4.6,4.0,4.0,4.8,5.0,2.2,5.0,4.0,3.6,5.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+383,3.8,3.8333333333333335,3.8333333333333335,4.2,4.0,2.0,3.6666666666666665,3.6666666666666665,4.0,4.0,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+384,3.4,3.6666666666666665,4.166666666666667,3.4,2.75,3.2,3.3333333333333335,3.4,3.0,4.2,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+385,3.4,4.0,2.6666666666666665,4.6,3.0,2.6,3.25,3.4,2.5,3.75,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+386,3.4,3.3333333333333335,3.6666666666666665,3.4,2.5,3.6,2.3333333333333335,2.6666666666666665,2.5,3.5,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+387,4.2,4.333333333333333,4.0,4.0,2.75,2.8,4.0,4.0,3.0,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+388,4.0,3.8333333333333335,3.5,3.8,3.75,3.0,3.75,3.2,3.2,3.6,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+389,2.8,3.1666666666666665,3.6666666666666665,3.6,3.5,2.4,4.0,4.0,3.0,3.4,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+390,4.6,4.166666666666667,3.8333333333333335,4.4,3.25,1.8,3.0,3.0,3.6,4.0,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+391,4.2,4.333333333333333,4.5,4.8,5.0,1.6,3.5,3.6,3.8,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+392,3.8,3.6666666666666665,4.5,3.4,3.25,1.8,4.0,4.6,3.8,4.6,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+393,4.2,3.8333333333333335,3.6666666666666665,4.2,3.75,3.6,3.6666666666666665,3.3333333333333335,3.6,3.75,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 4
+394,3.8,4.0,3.6666666666666665,4.4,3.75,2.8,5.0,4.0,5.0,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+395,3.2,2.1666666666666665,3.0,3.2,1.0,1.8,1.0,3.658333333333333,3.6,1.5,Baixa,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+396,4.4,4.666666666666667,4.5,4.8,4.25,3.2,4.75,4.6,4.6,4.6,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+397,3.2,3.3333333333333335,4.166666666666667,3.2,4.0,3.0,3.75,4.0,3.0,3.6,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+398,4.0,3.3333333333333335,4.166666666666667,4.0,4.25,2.8,4.0,3.8,3.6,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+399,4.4,3.8333333333333335,3.6666666666666665,4.0,3.75,2.4,3.0,3.6,3.0,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+400,4.4,4.833333333333333,4.5,4.2,3.5,2.4,3.75,4.2,4.6,4.2,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+401,4.0,4.5,5.0,3.0,5.0,1.2,4.75,5.0,5.0,5.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+402,4.0,2.5,2.8333333333333335,3.0,2.0,3.4,2.0,4.0,3.6,3.0,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+403,4.0,4.0,4.0,4.0,4.0,3.0,4.0,4.0,4.0,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+404,3.2,2.6666666666666665,2.5,2.6,2.0,2.0,3.0,3.0,4.0,3.3333333333333335,Baixa,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+405,4.0,4.333333333333333,4.333333333333333,4.8,4.75,4.6,4.25,4.0,4.0,3.8,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+406,2.8,2.8333333333333335,3.8333333333333335,4.0,3.25,2.2,3.0,3.0,3.2,3.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+407,4.6,4.166666666666667,4.0,3.8,3.75,1.8,4.0,4.0,3.6,5.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+408,4.0,4.666666666666667,5.0,4.4,3.75,1.6,5.0,3.658333333333333,3.6,4.75,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+409,3.2,3.5,2.6666666666666665,3.8,2.0,2.6,3.3333333333333335,3.5,3.6,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+410,2.6,3.0,3.1666666666666665,3.2,3.75,3.6,3.25,3.2,3.4,3.6,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+411,4.2,3.6666666666666665,3.8333333333333335,3.8,3.25,3.6,2.5,3.5,3.0,4.25,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+412,3.8,3.6666666666666665,3.6666666666666665,3.6,2.75,2.6,2.25,2.2,2.0,3.0,Média,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+413,4.0,3.5,4.0,3.2,3.75,2.6,3.6666666666666665,3.658333333333333,3.6,4.25,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 4
+414,4.0,3.6666666666666665,4.0,3.4,3.5,2.0,3.6666666666666665,4.0,3.6,3.8,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+415,4.2,3.6666666666666665,4.5,3.8,3.25,1.4,4.0,4.0,3.6,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+416,4.0,2.8333333333333335,2.5,2.8,3.0,3.6,2.6666666666666665,2.3333333333333335,4.0,3.75,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+417,3.4,3.5,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,Média,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+418,3.0,4.0,3.5,3.8,4.0,2.0,3.5,3.0,3.0,4.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 4
+419,4.2,4.0,4.5,4.2,4.25,2.0,3.6666666666666665,3.658333333333333,3.6,4.5,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+420,3.8,4.5,3.8333333333333335,3.2,2.5,1.8,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+421,3.4,2.5,3.1666666666666665,3.0,2.25,3.6,2.0,2.0,3.6,2.75,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+422,3.2,2.3333333333333335,3.5,2.6,3.0,3.4,3.6666666666666665,2.6,3.0,2.8,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 3,Perfil 3
+423,3.4,2.8333333333333335,3.8333333333333335,2.6,3.75,3.0,4.0,3.658333333333333,3.6,3.5,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+424,3.6,3.6666666666666665,3.6666666666666665,4.0,3.5,2.6,2.75,3.0,3.0,3.2,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+425,3.4,3.0,4.0,3.4,2.75,3.6,3.6666666666666665,3.0,3.6,3.75,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+426,3.4,3.3333333333333335,3.1666666666666665,3.6,3.0,2.4,3.0,2.6666666666666665,3.6,3.8,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+427,3.0,4.0,3.8333333333333335,3.6,3.75,1.8,3.0,4.5,3.6,4.0,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+428,3.8,2.3333333333333335,3.5,3.0,3.25,3.0,3.6666666666666665,2.0,3.0,3.0,Média,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+429,3.6,4.166666666666667,4.0,3.6,3.75,2.0,3.5,3.2,3.2,4.0,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+430,3.2,3.5,3.3333333333333335,3.4,2.75,2.6,3.75,3.25,3.6,3.4,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+431,4.8,4.333333333333333,4.0,4.2,3.75,2.2,4.0,4.0,3.6,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+432,2.6,2.6666666666666665,3.1666666666666665,3.8,3.0,1.0,1.5,4.0,4.5,3.5,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+433,4.4,4.5,3.6666666666666665,3.6,4.75,2.2,2.0,4.0,2.6,4.6,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+434,3.2,3.1666666666666665,3.8333333333333335,4.0,3.5,2.8,3.5,3.2,3.6,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+435,4.0,4.0,4.0,3.0,3.25,2.6,3.6666666666666665,4.0,3.6,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+436,4.4,3.8333333333333335,4.166666666666667,4.2,3.75,2.2,3.5,3.6666666666666665,3.3333333333333335,3.8,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+437,4.0,3.6666666666666665,3.3333333333333335,3.4,3.5,3.2,4.0,3.4,3.4,3.2,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+438,3.4,3.6666666666666665,3.5,4.0,2.75,2.6,3.6666666666666665,3.658333333333333,3.6,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+439,3.8,2.3333333333333335,3.3333333333333335,3.2,3.75,4.8,3.6666666666666665,4.0,3.6,2.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+440,3.2,3.3333333333333335,3.3333333333333335,3.2,2.75,2.0,2.5,3.6666666666666665,4.0,3.6666666666666665,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+441,3.8,3.5,4.0,4.0,3.5,3.4,4.0,3.4,3.6,4.0,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 4
+442,3.4,3.8333333333333335,3.6666666666666665,3.8,3.5,2.4,3.6666666666666665,4.0,4.0,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 4
+443,2.4,2.5,3.1666666666666665,3.6,2.0,3.6,1.0,3.658333333333333,3.6,1.75,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+444,4.0,4.333333333333333,4.0,4.4,3.75,2.4,4.5,4.4,3.6,4.4,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+445,4.6,4.5,3.5,4.6,2.75,1.4,3.6666666666666665,3.658333333333333,3.6,4.5,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+446,5.0,4.833333333333333,5.0,4.6,4.25,1.0,3.5,4.0,3.6,4.8,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+447,4.2,3.6666666666666665,3.6666666666666665,3.8,4.25,3.0,3.5,3.2,3.8,4.2,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+448,3.6,3.5,4.0,3.0,4.5,4.2,4.0,4.0,3.6,4.0,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 4
+449,4.6,4.333333333333333,3.8333333333333335,5.0,4.0,1.4,3.3333333333333335,3.5,3.5,4.2,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+450,4.4,4.333333333333333,5.0,4.6,4.75,1.2,4.0,5.0,3.6,4.5,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+451,4.2,4.0,4.166666666666667,3.2,3.25,3.0,3.0,2.5,3.0,4.2,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 2
+452,3.2,3.5,3.6666666666666665,3.8,3.75,3.2,3.0,3.0,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+453,4.4,4.666666666666667,4.5,4.6,4.25,1.6,2.75,4.2,4.4,4.6,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+454,4.8,4.166666666666667,3.8333333333333335,3.8,4.0,3.4,3.25,3.8,3.6,5.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+455,4.8,4.166666666666667,3.3333333333333335,4.2,4.0,2.2,3.3333333333333335,4.0,4.333333333333333,4.75,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 1,Perfil 2
+456,4.6,4.5,4.0,3.6,4.25,2.0,3.25,3.0,3.6,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+457,3.8,3.5,3.6666666666666665,3.6,4.5,1.6,3.5,4.333333333333333,3.4,3.8,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+458,4.0,3.5,3.6666666666666665,3.2,2.5,3.0,3.6666666666666665,3.0,3.6,3.8,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+459,3.4,4.833333333333333,4.833333333333333,4.4,4.0,1.4,3.6666666666666665,3.658333333333333,3.6,4.75,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+460,3.6,3.8333333333333335,4.0,3.8,3.5,3.2,3.0,4.0,3.8,4.0,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 4
+461,3.2,2.8333333333333335,2.6666666666666665,3.4,3.25,4.0,2.0,3.658333333333333,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+462,3.4,3.6666666666666665,3.6666666666666665,3.8,3.0,3.6,3.75,3.4,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+463,3.6,2.6666666666666665,3.0,3.2,2.25,3.6,2.75,3.2,2.6,3.4,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+464,4.0,4.833333333333333,4.0,3.4,4.0,4.0,4.0,3.658333333333333,3.6,4.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+465,3.2,3.5,3.6666666666666665,4.0,3.0,2.4,3.5,3.2,3.8,3.8,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+466,3.8,4.0,3.5,3.6,3.25,3.0,3.6666666666666665,3.0,3.5,3.6,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+467,3.6,3.5,3.6666666666666665,3.4,3.25,2.0,4.0,4.0,3.6,4.25,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 4
+468,4.0,3.5,3.5,3.6,3.25,2.8,3.0,3.6666666666666665,2.0,4.25,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+469,3.4,3.6666666666666665,4.333333333333333,4.4,5.0,3.2,4.0,4.0,4.0,4.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+470,3.8,4.0,3.0,3.8,4.0,3.0,4.25,3.2,5.0,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+471,4.0,3.5,4.833333333333333,3.8,5.0,2.2,5.0,4.5,4.0,5.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+472,3.0,4.166666666666667,3.8333333333333335,3.4,3.25,3.4,3.75,4.0,3.0,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+473,3.8,3.8333333333333335,3.3333333333333335,3.6,3.5,2.4,3.0,3.3333333333333335,4.0,3.8,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+474,3.6,3.1666666666666665,2.3333333333333335,3.4,1.75,4.0,2.3333333333333335,2.5,3.6,2.5,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+475,3.8,4.166666666666667,4.833333333333333,4.6,4.5,3.6,4.25,4.4,4.0,4.2,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+476,3.8,4.0,3.5,3.6,3.25,3.0,3.0,3.658333333333333,3.0,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+477,3.6,3.5,4.333333333333333,4.0,4.5,2.6,3.0,4.0,3.0,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+478,4.0,4.333333333333333,4.5,4.2,3.0,1.2,4.0,3.658333333333333,3.6,5.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+479,3.0,3.1666666666666665,3.3333333333333335,3.8,3.75,3.0,3.6666666666666665,3.0,3.0,3.75,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+480,4.0,4.0,4.0,4.0,4.75,4.6,4.5,4.0,4.0,4.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+481,3.4,3.5,3.6666666666666665,2.6,1.25,1.4,2.0,3.658333333333333,3.6,4.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+482,3.4,2.0,1.3333333333333333,2.0,1.0,5.0,1.0,1.0,3.6,1.4,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+483,4.0,3.8333333333333335,4.0,3.4,4.25,3.4,3.25,3.2,3.4,4.0,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 4
+484,4.6,4.833333333333333,4.666666666666667,5.0,3.25,1.0,4.0,5.0,4.333333333333333,5.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+485,3.6,2.1666666666666665,3.0,2.4,3.0,3.4,3.0,3.0,3.0,3.0,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+486,3.4,3.0,3.6666666666666665,3.8,3.0,2.4,2.0,2.4,2.8,4.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+487,3.2,3.8333333333333335,3.5,3.4,2.75,3.8,2.25,2.8,3.0,3.2,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+488,3.4,3.3333333333333335,2.1666666666666665,3.4,2.25,4.6,3.6666666666666665,1.0,3.6,2.5,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+489,4.2,3.6666666666666665,2.3333333333333335,3.4,2.75,4.6,3.6666666666666665,3.658333333333333,3.6,3.25,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+490,3.6,3.3333333333333335,3.6666666666666665,3.0,3.0,3.2,3.5,3.4,3.0,3.4,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+491,4.6,4.166666666666667,4.166666666666667,3.6,4.0,3.4,3.0,4.5,3.6,4.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+492,3.8,3.3333333333333335,3.8333333333333335,4.4,3.5,1.4,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+493,4.2,4.0,3.5,4.0,3.25,3.0,5.0,5.0,5.0,5.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+494,4.2,4.5,4.5,4.0,4.25,2.2,4.0,4.0,3.5,4.5,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+495,2.6,3.1666666666666665,3.3333333333333335,1.6,4.0,4.4,3.75,3.0,3.8,2.6,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 4
+496,3.8,4.166666666666667,3.6666666666666665,3.8,3.25,1.6,2.5,3.6666666666666665,3.6,3.8,Baixa,SK,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+497,2.8,3.8333333333333335,4.0,3.4,2.25,2.8,3.5,4.2,3.6,2.8,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+498,4.2,4.333333333333333,4.5,3.0,4.25,3.6,3.6666666666666665,4.0,3.6,5.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+499,3.6,3.1666666666666665,3.3333333333333335,3.6,3.0,2.0,4.0,3.658333333333333,3.6,3.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+500,4.0,3.3333333333333335,3.5,4.0,2.25,4.2,2.0,2.6666666666666665,3.6,2.6,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+501,4.4,3.6666666666666665,3.8333333333333335,3.6,4.0,2.4,4.0,4.0,4.0,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+502,3.0,2.6666666666666665,3.6666666666666665,4.4,2.5,2.2,5.0,3.658333333333333,3.6,3.5,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+503,3.0,3.1666666666666665,2.8333333333333335,3.4,3.5,3.4,3.75,4.0,4.5,3.75,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+504,4.8,4.166666666666667,4.5,3.4,4.75,2.6,4.0,5.0,4.4,5.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+505,4.4,4.166666666666667,4.5,3.4,4.5,1.2,4.0,4.25,3.6,5.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+506,3.8,4.333333333333333,4.166666666666667,4.6,4.0,2.4,4.0,3.658333333333333,3.6,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+507,4.2,5.0,3.6666666666666665,4.6,4.0,2.0,3.6666666666666665,3.658333333333333,1.0,3.0,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+508,3.4,3.0,2.3333333333333335,3.2,2.25,3.6,3.0,2.8,3.4,3.2,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+509,4.8,3.8333333333333335,3.6666666666666665,3.6,3.5,2.2,4.0,4.0,4.0,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+510,4.2,3.0,3.6666666666666665,3.4,3.75,2.0,3.5,3.4,4.4,4.0,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+511,3.2,3.5,3.5,2.4,3.0,4.8,4.0,3.0,2.8,3.8,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+512,4.8,4.5,4.333333333333333,4.8,5.0,1.4,3.6666666666666665,5.0,4.0,5.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+513,3.2,3.6666666666666665,3.3333333333333335,3.2,3.25,2.6,4.0,3.658333333333333,3.6,3.6666666666666665,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+514,4.4,3.8333333333333335,4.0,3.4,4.0,1.4,4.25,4.0,3.6,4.6,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+515,3.0,3.5,3.5,3.2,2.75,2.0,4.0,2.6666666666666665,3.6,3.75,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+516,3.6,3.1666666666666665,4.166666666666667,4.2,4.0,1.4,3.6666666666666665,4.0,5.0,2.75,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+517,4.2,4.833333333333333,4.666666666666667,4.0,4.0,2.6,3.0,4.0,3.6,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+518,4.4,3.5,3.8333333333333335,3.4,3.5,3.6,4.0,3.658333333333333,4.0,4.0,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+519,4.0,4.0,4.0,4.0,3.75,3.0,3.6666666666666665,3.658333333333333,3.6,3.8,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+520,4.2,4.0,3.8333333333333335,4.4,3.5,1.4,3.6666666666666665,3.5,3.6,4.666666666666667,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+521,4.2,4.0,3.8333333333333335,4.2,4.5,2.4,3.25,3.0,3.3333333333333335,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+522,3.4,3.0,3.3333333333333335,3.2,2.75,2.4,3.75,3.4,3.4,3.2,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+523,4.0,3.5,4.666666666666667,3.8,5.0,2.8,4.25,4.0,4.0,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+524,4.6,5.0,4.5,5.0,5.0,2.4,3.25,3.0,4.0,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+525,2.8,3.8333333333333335,2.3333333333333335,3.8,3.25,3.0,3.0,3.0,3.2,3.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+526,5.0,4.666666666666667,5.0,5.0,5.0,3.2,3.5,3.8,3.2,5.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+527,3.2,3.5,4.333333333333333,4.0,4.0,3.0,4.0,4.4,4.2,4.2,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+528,3.6,4.0,3.6666666666666665,3.8,2.75,2.8,2.0,3.658333333333333,3.6666666666666665,3.6,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+529,2.6,4.166666666666667,4.833333333333333,4.0,4.0,2.8,3.3333333333333335,3.3333333333333335,3.5,4.8,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+530,4.0,4.166666666666667,3.8333333333333335,5.0,3.25,2.8,3.5,4.0,3.5,3.6,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+531,3.8,2.0,1.6666666666666667,2.2,1.5,5.0,1.0,1.0,1.0,1.0,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+532,3.0,3.0,3.6666666666666665,3.8,3.25,2.6,5.0,5.0,3.6,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 3,Perfil 4
+533,4.4,4.833333333333333,4.833333333333333,4.8,5.0,2.0,3.6666666666666665,4.0,4.0,4.4,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+534,4.0,3.5,4.0,3.4,3.75,2.4,3.25,3.6,3.4,3.6,Média,SK,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+535,2.8,2.0,2.8333333333333335,2.4,2.0,2.8,1.3333333333333333,1.0,3.6,1.2,Média,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+536,3.8,3.8333333333333335,3.8333333333333335,3.8,3.5,1.8,3.25,3.2,3.4,4.0,Baixa,SK,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+537,3.4,4.0,3.6666666666666665,4.4,2.75,3.4,3.6666666666666665,3.5,3.6,3.75,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+538,4.4,4.5,4.0,4.0,4.0,1.0,3.5,4.0,3.6,3.75,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+539,4.0,3.8333333333333335,3.3333333333333335,4.0,4.0,3.4,4.0,4.4,4.8,4.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+540,4.0,4.166666666666667,4.333333333333333,3.8,4.25,2.0,4.0,3.4,3.6,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+541,3.6,4.0,4.666666666666667,4.4,4.5,1.0,5.0,4.4,4.25,4.2,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+542,3.2,3.6666666666666665,4.666666666666667,3.6,4.75,4.4,3.5,3.2,2.6,3.6,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+543,4.0,3.6666666666666665,3.3333333333333335,3.0,3.25,3.0,3.0,3.2,3.0,3.0,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+544,4.4,4.333333333333333,4.333333333333333,4.2,4.25,2.4,4.0,4.2,4.0,4.6,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+545,3.6,4.166666666666667,4.166666666666667,3.6,4.0,1.2,4.0,3.6666666666666665,3.6666666666666665,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+546,3.8,3.5,4.166666666666667,3.4,3.75,2.4,4.0,3.8,3.8,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+547,3.0,3.5,3.5,4.0,3.25,2.6,3.3333333333333335,3.658333333333333,3.6,3.6,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+548,5.0,3.5,4.166666666666667,3.8,4.25,2.2,2.75,3.4,3.4,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+549,4.0,3.8333333333333335,4.0,4.0,3.75,1.0,3.75,3.8,3.0,4.0,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+550,4.4,4.666666666666667,4.833333333333333,4.4,4.75,2.8,3.25,4.2,3.8,4.8,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+551,4.6,4.833333333333333,4.166666666666667,4.6,4.25,1.6,4.333333333333333,4.0,4.0,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+552,4.2,4.833333333333333,4.166666666666667,4.0,5.0,1.2,5.0,4.0,4.8,4.4,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+553,3.0,3.0,4.0,1.2,3.75,4.0,3.6666666666666665,3.658333333333333,4.0,4.333333333333333,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+554,3.0,3.3333333333333335,3.5,3.8,3.25,2.0,3.5,3.0,3.0,3.8,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+555,4.2,3.5,3.5,3.2,3.25,2.8,3.25,3.0,4.0,3.8,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+556,3.4,4.666666666666667,4.166666666666667,3.6,4.25,1.4,3.5,5.0,3.6,5.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+557,3.6,4.0,3.8333333333333335,4.0,3.5,1.6,3.6666666666666665,3.6,3.5,4.4,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+558,4.2,4.5,4.5,4.0,4.0,3.0,3.6666666666666665,4.4,3.0,3.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+559,4.0,3.8333333333333335,4.0,4.0,4.0,2.6,3.6666666666666665,3.658333333333333,3.6666666666666665,3.4,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+560,4.2,3.8333333333333335,3.6666666666666665,3.6,2.5,3.2,5.0,3.6666666666666665,4.0,4.333333333333333,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+561,4.4,4.333333333333333,4.5,4.0,4.5,2.8,3.6666666666666665,5.0,3.6,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+562,3.8,3.3333333333333335,3.3333333333333335,3.8,3.75,3.4,4.0,4.0,2.0,3.4,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+563,3.4,2.8333333333333335,2.5,4.4,1.75,2.0,3.6666666666666665,3.5,3.6,2.5,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+564,4.0,4.833333333333333,4.666666666666667,4.8,4.0,3.2,4.0,3.658333333333333,3.6,4.2,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+565,2.8,2.0,2.0,2.0,3.5,2.0,2.0,2.0,2.0,2.0,Baixa,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+566,4.8,4.666666666666667,4.833333333333333,3.6,4.25,2.2,4.666666666666667,5.0,4.0,4.8,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+567,2.2,2.6666666666666665,2.6666666666666665,3.0,2.0,3.4,2.0,1.3333333333333333,4.0,1.8,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+568,3.2,3.3333333333333335,3.1666666666666665,3.4,3.25,3.8,3.6666666666666665,4.0,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+569,3.0,2.5,2.3333333333333335,2.4,2.0,3.4,1.75,2.4,3.8,2.4,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+570,2.6,3.3333333333333335,3.3333333333333335,4.0,3.0,2.2,2.75,3.2,2.8,3.4,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+571,3.6,3.3333333333333335,3.3333333333333335,3.2,3.25,3.6,2.25,2.6,3.2,3.8,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+572,3.2,2.0,2.6666666666666665,1.8,1.75,1.6,2.0,1.8,4.2,1.8,Baixa,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+573,4.2,4.0,3.8333333333333335,4.2,3.75,3.4,3.6666666666666665,4.0,4.666666666666667,4.2,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+574,4.0,3.6666666666666665,3.6666666666666665,2.8,3.25,3.2,3.3333333333333335,3.6,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+575,3.6,3.1666666666666665,3.1666666666666665,3.4,2.5,4.0,2.0,2.0,3.6,4.0,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+576,3.6,4.0,4.166666666666667,4.0,3.75,2.4,4.0,3.2,2.8,4.5,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+577,4.2,3.3333333333333335,3.8333333333333335,3.4,3.0,3.6,3.3333333333333335,3.0,4.0,3.25,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+578,3.4,3.1666666666666665,3.0,2.8,2.0,2.2,2.0,2.4,3.2,2.8,Média,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+579,3.2,3.5,4.0,4.0,3.5,2.0,2.0,3.5,3.6,3.5,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+580,4.0,4.5,4.166666666666667,5.0,4.75,1.6,4.0,4.75,4.4,5.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+581,2.8,3.1666666666666665,3.8333333333333335,2.4,3.75,3.2,3.6666666666666665,3.0,3.6,3.8,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+582,2.8,4.0,3.5,3.4,3.0,4.8,4.0,3.3333333333333335,2.5,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+583,4.2,4.166666666666667,4.333333333333333,3.6,4.0,2.0,4.0,4.0,4.0,4.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+584,3.0,3.0,3.3333333333333335,3.2,3.75,3.2,3.5,3.25,3.5,3.8,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+585,3.4,3.0,3.8333333333333335,4.0,3.0,1.6,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 4
+586,4.4,4.333333333333333,4.666666666666667,4.2,4.25,1.8,3.3333333333333335,4.333333333333333,3.5,5.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+587,3.8,3.8333333333333335,4.166666666666667,3.8,3.0,1.4,4.0,3.6666666666666665,3.5,4.0,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+588,4.2,3.5,3.5,4.4,2.25,2.4,2.3333333333333335,3.0,3.6,3.5,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+589,4.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,Alta,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+590,3.6,3.3333333333333335,3.3333333333333335,3.4,2.25,2.0,2.5,3.0,2.0,3.2,Baixa,SK,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+591,4.0,3.0,3.3333333333333335,3.6,3.0,3.2,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+592,2.6,2.6666666666666665,2.6666666666666665,3.0,2.75,1.0,2.0,3.0,3.6,2.0,Baixa,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+593,4.0,3.1666666666666665,3.5,3.8,3.5,3.6,4.25,4.2,3.4,3.6,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+594,4.8,4.333333333333333,4.666666666666667,4.2,4.25,2.8,4.0,5.0,5.0,5.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+595,4.2,3.5,3.8333333333333335,4.0,3.75,2.4,4.666666666666667,4.333333333333333,3.8,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+596,3.0,3.0,2.0,3.0,3.25,1.6,3.25,3.8,3.4,3.4,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+597,4.0,3.6666666666666665,3.6666666666666665,4.8,5.0,2.2,4.0,3.4,4.0,4.4,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 1,Perfil 1
+598,4.0,3.1666666666666665,3.5,2.2,4.0,3.8,4.0,2.8,4.0,3.4,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+599,2.2,2.5,3.1666666666666665,4.6,4.5,3.2,3.5,4.0,3.6,3.6,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+600,2.8,3.6666666666666665,3.1666666666666665,3.0,4.0,2.4,2.75,3.6,3.6,3.6,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+601,3.8,3.3333333333333335,3.3333333333333335,3.6,4.0,2.0,3.5,3.4,3.2,4.0,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 4
+602,4.0,4.0,4.166666666666667,4.0,2.5,2.6,5.0,5.0,5.0,5.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 6
+603,3.6,4.333333333333333,4.166666666666667,3.8,4.0,2.8,2.5,3.658333333333333,3.6,4.0,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+604,4.0,4.166666666666667,4.333333333333333,3.8,3.5,2.2,4.0,3.6666666666666665,3.6666666666666665,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+605,3.6,3.3333333333333335,3.6666666666666665,3.4,3.25,2.0,3.5,3.2,2.8,3.8,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+606,3.6,4.333333333333333,4.333333333333333,3.0,3.25,2.4,3.0,4.0,4.0,3.8,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+607,4.0,3.5,3.8333333333333335,4.0,3.75,1.8,4.333333333333333,4.0,3.2,3.8,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+608,4.0,4.666666666666667,4.333333333333333,4.4,4.5,2.4,3.6666666666666665,4.0,4.0,4.6,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+609,3.6,3.8333333333333335,3.8333333333333335,4.4,3.75,2.2,3.3333333333333335,3.658333333333333,3.6,4.5,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+610,2.0,3.0,3.5,3.2,3.0,4.6,3.3333333333333335,1.2,3.0,2.2,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+611,3.6,4.0,3.8333333333333335,3.4,3.5,1.8,3.0,3.0,3.8,4.4,Baixa,SK,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+612,4.2,4.166666666666667,4.333333333333333,3.6,3.25,2.0,4.0,4.0,4.0,4.2,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+613,4.0,3.8333333333333335,4.0,3.8,3.5,3.2,4.0,2.6,3.5,3.6666666666666665,Alta,SK,Perfil 2,Moderados,Perfil 2,Perfil 3,Perfil 4
+614,3.8,3.6666666666666665,4.0,4.0,4.0,4.4,3.6666666666666665,3.658333333333333,3.6,3.0,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 5,Perfil 4
+615,4.2,4.833333333333333,4.333333333333333,3.6,3.75,1.8,3.25,3.2,3.0,4.4,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+616,3.8,3.8333333333333335,3.5,3.6,4.0,3.0,3.0,2.3333333333333335,2.75,3.6,Média,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+617,2.2,2.0,1.0,4.2,1.5,4.4,3.0,1.0,3.6,4.0,Alta,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+618,3.6,3.6666666666666665,3.6666666666666665,3.6,3.25,2.0,2.0,3.658333333333333,3.6,3.5,Baixa,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+619,4.2,4.333333333333333,3.3333333333333335,4.8,2.75,1.6,3.0,3.658333333333333,3.0,4.4,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+620,4.4,3.5,3.8333333333333335,3.4,3.75,3.2,4.0,3.8,3.2,3.8,Alta,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 4
+621,5.0,4.666666666666667,5.0,5.0,5.0,1.8,5.0,5.0,5.0,5.0,Baixa,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+622,4.0,3.5,4.0,2.6,3.25,3.0,3.5,4.0,4.0,4.4,Média,SK,Perfil 1,Moderados,Perfil 2,Perfil 3,Perfil 4
+623,3.8,2.3333333333333335,3.1666666666666665,2.0,2.0,1.0,4.0,1.6666666666666667,3.6,2.4,Baixa,SK,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+624,5.0,4.833333333333333,3.6666666666666665,3.6,3.25,2.0,3.0,4.0,3.0,3.8,Baixa,SK,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+625,3.8,4.166666666666667,4.666666666666667,4.2,4.25,2.2,4.0,4.333333333333333,4.0,4.4,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+626,3.2,3.6666666666666665,4.0,3.2,2.75,3.4,4.0,4.0,3.4,3.5,Alta,SK,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+627,3.8,4.0,4.333333333333333,3.6,4.0,2.8,4.0,3.658333333333333,4.0,4.0,Média,SK,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+628,4.6,4.166666666666667,4.5,4.2,5.0,2.6,4.25,4.2,4.0,4.0,Média,CZ,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+629,2.8,3.5,3.1666666666666665,3.8,4.0,2.2,4.0,3.0,4.0,3.0,Média,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+630,3.6,3.6666666666666665,4.0,4.2,3.25,3.2,3.5,3.4,3.6,3.75,Alta,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+631,5.0,3.6666666666666665,4.166666666666667,3.6,4.75,2.0,3.6666666666666665,4.0,3.5,4.2,Baixa,CZ,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+632,4.4,3.6666666666666665,4.333333333333333,3.8,4.25,3.0,4.75,4.75,3.8,3.8,Média,CZ,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+633,3.4,3.0,2.6666666666666665,3.6,2.75,3.6,1.5,3.0,1.8,3.0,Alta,CZ,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+634,3.0,3.0,2.3333333333333335,4.2,1.0,3.0,2.0,3.0,3.0,1.0,Média,CZ,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+635,4.0,3.8333333333333335,2.8333333333333335,3.8,2.25,1.8,2.25,2.8,3.4,3.4,Baixa,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+636,4.2,4.666666666666667,4.5,4.6,4.75,2.2,5.0,3.658333333333333,3.4,3.3333333333333335,Média,CZ,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+637,5.0,3.3333333333333335,3.5,4.0,3.5,2.8,3.6666666666666665,3.6666666666666665,4.0,4.4,Média,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+638,4.6,4.0,3.0,3.6,3.25,3.2,3.0,3.0,3.0,3.0,Alta,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+639,3.6,2.8333333333333335,4.166666666666667,3.2,4.0,2.4,3.75,3.2,4.0,3.6,Média,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+640,3.8,3.6666666666666665,3.3333333333333335,4.2,3.5,3.6,2.6666666666666665,4.0,3.0,3.5,Alta,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+641,4.8,4.0,4.5,3.2,4.25,2.4,3.0,3.658333333333333,5.0,3.6,Média,CZ,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+642,3.8,3.1666666666666665,3.6666666666666665,3.8,3.5,3.2,3.25,3.6,2.8,3.6,Alta,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+643,3.8,3.1666666666666665,3.5,4.0,2.75,2.2,1.5,3.0,3.0,2.6,Média,CZ,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+644,4.2,3.3333333333333335,4.166666666666667,4.6,4.25,2.2,4.0,3.3333333333333335,4.0,4.2,Média,CZ,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+645,4.0,3.6666666666666665,3.6666666666666665,4.8,3.5,3.0,3.6666666666666665,3.658333333333333,3.6,4.0,Média,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+646,3.4,3.8333333333333335,3.0,4.0,4.0,1.6,3.0,3.0,3.0,3.0,Baixa,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+647,3.4,3.0,3.5,3.6,2.75,3.0,2.5,2.8,3.0,2.0,Média,CZ,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+648,4.0,3.5,3.1666666666666665,3.4,3.25,3.2,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+649,4.2,3.5,3.1666666666666665,3.2,3.0,2.4,3.25,3.2,3.5,4.0,Média,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+650,3.6,2.6666666666666665,3.6666666666666665,2.2,3.5,3.0,3.0,3.658333333333333,3.6,3.75,Média,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+651,4.0,4.666666666666667,4.333333333333333,5.0,3.75,2.6,4.0,3.75,3.5,4.6,Média,CZ,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+652,4.2,3.8333333333333335,4.333333333333333,4.8,4.5,1.0,5.0,4.666666666666667,3.6,4.6,Baixa,CZ,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+653,3.4,4.666666666666667,3.3333333333333335,4.4,2.75,1.2,2.75,2.8,4.0,2.3333333333333335,Baixa,CZ,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+654,4.6,4.0,3.1666666666666665,4.2,2.75,1.2,2.75,2.4,2.6,2.4,Baixa,CZ,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 3
+655,5.0,5.0,4.5,5.0,4.25,1.2,4.333333333333333,4.666666666666667,5.0,4.25,Baixa,CZ,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+656,3.8,3.5,4.166666666666667,3.8,4.0,2.0,2.75,3.2,3.2,3.4,Baixa,CZ,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+657,4.6,4.0,3.3333333333333335,3.8,3.25,1.8,3.6666666666666665,3.4,3.6,3.6,Baixa,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+658,4.2,4.166666666666667,4.833333333333333,3.4,4.75,2.2,4.0,4.0,3.6,4.0,Média,CZ,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 1,Perfil 1
+659,3.6,3.6666666666666665,3.1666666666666665,3.8,3.0,2.2,3.75,3.6,2.6,3.6,Média,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+660,3.6,3.3333333333333335,3.3333333333333335,2.0,2.75,2.0,3.6666666666666665,3.658333333333333,3.0,3.2,Baixa,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+661,3.4,4.333333333333333,4.333333333333333,4.8,4.5,1.4,3.6666666666666665,4.0,3.5,4.25,Baixa,CZ,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 1,Perfil 1
+662,3.6,4.5,3.8333333333333335,3.8,3.75,1.4,5.0,5.0,3.25,4.6,Baixa,CZ,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+663,5.0,3.6666666666666665,3.6666666666666665,3.8,4.0,2.4,4.0,3.658333333333333,4.5,4.0,Média,CZ,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 6
+664,3.8,3.8333333333333335,4.333333333333333,4.2,3.75,1.8,3.6666666666666665,3.4,3.8,4.0,Baixa,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+665,3.8,4.333333333333333,4.0,4.2,3.0,3.2,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+666,3.6,3.3333333333333335,4.0,2.8,4.75,2.2,4.0,3.6,3.0,3.6,Média,CZ,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 4
+667,5.0,3.6666666666666665,3.6666666666666665,3.8,3.5,3.0,3.3333333333333335,3.658333333333333,3.6,3.5,Média,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+668,3.4,4.166666666666667,3.5,3.8,3.25,3.2,4.666666666666667,3.0,2.6,3.2,Alta,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+669,3.4,3.5,3.5,3.6,4.0,2.2,3.0,3.2,3.8,3.0,Média,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+670,3.8,4.833333333333333,4.666666666666667,2.2,5.0,1.0,4.666666666666667,5.0,5.0,4.6,Baixa,CZ,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+671,4.4,4.0,4.0,3.4,3.75,3.0,4.0,4.5,4.2,4.0,Média,CZ,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+672,4.2,4.333333333333333,3.1666666666666665,4.4,2.0,2.4,2.0,2.0,3.6,4.0,Média,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+673,3.6,3.3333333333333335,3.5,3.6,3.5,3.6,3.6666666666666665,5.0,3.6,4.0,Alta,CZ,Perfil 1,Moderados,Perfil 3,Perfil 3,Perfil 4
+674,4.4,4.5,4.333333333333333,3.8,4.25,1.4,4.25,4.2,4.0,3.75,Baixa,CZ,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+675,4.0,4.166666666666667,3.6666666666666665,4.2,3.0,3.2,3.3333333333333335,3.4,3.6,4.0,Alta,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+676,4.4,4.666666666666667,4.333333333333333,4.0,3.5,2.2,3.6666666666666665,3.658333333333333,3.6,3.8,Média,CZ,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+677,3.4,3.6666666666666665,3.3333333333333335,4.0,2.75,2.4,3.6666666666666665,4.0,3.6,3.5,Média,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+678,4.4,4.0,4.666666666666667,3.6,4.25,2.6,4.333333333333333,5.0,3.25,4.0,Média,CZ,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+679,3.6,3.8333333333333335,4.166666666666667,3.8,3.5,1.2,4.0,3.4,3.3333333333333335,4.4,Baixa,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+680,4.4,4.333333333333333,4.5,3.6,4.0,2.4,3.5,3.6,3.3333333333333335,3.8,Média,CZ,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+681,4.0,3.8333333333333335,3.8333333333333335,4.2,3.0,2.0,3.0,3.0,3.0,3.0,Baixa,CZ,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+682,4.0,4.0,4.0,4.0,4.0,2.2,3.3333333333333335,3.6666666666666665,3.6,4.0,Média,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+683,3.8,4.0,3.8333333333333335,4.2,3.75,2.0,3.3333333333333335,4.0,3.75,3.5,Baixa,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+684,4.0,3.3333333333333335,3.6666666666666665,4.2,3.0,2.2,3.75,4.5,3.6,2.8,Média,CZ,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 4
+685,4.8,4.5,4.0,4.6,3.5,1.6,5.0,4.0,4.8,4.75,Baixa,CZ,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+686,5.0,4.666666666666667,4.0,4.6,3.5,1.6,5.0,4.0,4.8,4.75,Baixa,CZ,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+687,3.0,3.6666666666666665,2.8333333333333335,3.8,3.0,3.0,2.5,2.6,3.0,2.0,Média,CZ,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+688,4.6,3.8333333333333335,3.3333333333333335,3.8,3.0,3.4,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 4
+689,4.4,4.0,3.8333333333333335,4.6,4.5,1.4,3.75,3.4,4.6,4.2,Baixa,CZ,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+690,5.0,4.666666666666667,5.0,4.6,5.0,1.6,2.0,3.4,3.0,3.0,Baixa,CZ,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+691,3.8,4.0,3.1666666666666665,4.0,4.25,2.6,3.0,5.0,3.25,3.4,Média,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+692,4.0,3.8333333333333335,4.0,4.2,3.25,1.6,3.0,3.658333333333333,3.6,3.6666666666666665,Baixa,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+693,4.0,3.3333333333333335,2.8333333333333335,3.8,3.5,2.0,4.0,4.0,4.5,3.6,Baixa,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 4
+694,4.0,2.8333333333333335,4.166666666666667,4.0,3.75,2.2,4.0,3.4,3.2,3.6,Média,CZ,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 4
+695,4.8,4.5,4.5,4.2,3.5,1.6,4.333333333333333,4.666666666666667,3.25,4.2,Baixa,CZ,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+696,5.0,4.166666666666667,3.6666666666666665,4.0,3.0,1.8,3.25,4.0,3.2,3.0,Baixa,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+697,4.2,3.6666666666666665,3.6666666666666665,3.6,3.75,2.0,4.5,3.6,3.0,4.2,Baixa,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+698,4.4,2.6666666666666665,3.0,3.6,2.25,2.4,3.6666666666666665,3.0,3.6,3.3333333333333335,Média,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+699,1.0,1.0,1.1666666666666667,1.6,1.0,4.8,1.0,1.0,1.0,1.0,Alta,CZ,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+700,4.4,2.8333333333333335,3.5,4.2,3.5,3.0,4.25,5.0,4.5,3.6,Média,CZ,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+701,4.2,3.6666666666666665,4.833333333333333,3.6,4.75,2.4,4.0,3.8,3.8,4.25,Média,CZ,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+702,5.0,2.5,3.3333333333333335,3.4,2.5,3.2,4.0,3.75,3.6,3.0,Alta,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+703,3.8,3.6666666666666665,4.5,3.0,3.5,2.6,2.75,3.0,3.4,3.2,Média,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+704,4.0,3.8333333333333335,3.6666666666666665,3.6,3.5,1.8,3.75,3.6,3.0,3.6,Baixa,CZ,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+705,4.0,3.6666666666666665,3.3333333333333335,3.4,3.25,3.2,3.0,3.4,3.2,3.0,Alta,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+706,4.6,4.0,3.8333333333333335,3.4,4.0,1.0,3.75,3.8,4.2,3.2,Baixa,CZ,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+707,4.0,3.1666666666666665,4.333333333333333,3.0,4.5,3.2,3.5,4.2,3.0,3.8,Alta,CZ,Perfil 1,Moderados,Perfil 2,Perfil 3,Perfil 4
+708,3.6,3.1666666666666665,2.6666666666666665,4.2,2.0,2.4,2.25,3.0,3.0,3.0,Média,CZ,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+709,3.4,3.6666666666666665,4.0,4.4,4.0,2.6,3.0,3.6,2.6,4.6,Média,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+710,4.0,4.333333333333333,2.8333333333333335,4.2,2.0,2.6,3.0,3.25,1.75,1.0,Média,CZ,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+711,3.6,3.3333333333333335,3.8333333333333335,3.8,3.25,2.8,2.0,3.658333333333333,3.6,3.0,Média,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+712,4.2,3.6666666666666665,3.5,3.6,3.5,3.2,3.0,3.5,2.8,3.8,Alta,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+713,3.6,4.0,2.8333333333333335,3.8,2.5,1.0,3.0,3.0,2.8,2.8,Baixa,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+714,3.2,3.5,4.0,4.4,3.5,3.6,3.75,3.2,3.0,3.0,Alta,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+715,4.4,4.5,4.166666666666667,4.0,3.75,2.0,5.0,4.25,4.0,4.2,Baixa,CZ,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+716,4.0,3.3333333333333335,2.6666666666666665,3.8,1.75,2.8,3.5,3.0,4.4,3.6,Média,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+717,3.8,4.833333333333333,4.333333333333333,5.0,3.25,2.0,3.0,4.2,3.2,4.6,Baixa,CZ,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+718,3.4,3.6666666666666665,3.8333333333333335,3.6,3.5,3.4,2.5,3.5,3.6,3.75,Alta,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+719,3.4,3.1666666666666665,3.0,3.0,3.0,3.2,1.75,2.2,2.8,2.4,Alta,CZ,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+720,3.0,3.8333333333333335,3.6666666666666665,4.0,3.5,2.6,2.0,3.0,3.0,3.0,Média,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+721,4.2,5.0,5.0,5.0,5.0,3.8,1.0,3.658333333333333,3.6,4.0,Alta,CZ,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+722,3.8,3.5,3.8333333333333335,3.8,3.0,1.6,3.6666666666666665,3.658333333333333,3.6,5.0,Baixa,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+723,3.8,3.3333333333333335,4.166666666666667,4.4,3.5,3.0,3.25,3.4,3.6,3.6,Média,CZ,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 4
+724,3.4,4.0,4.0,4.0,4.25,1.6,2.5,3.25,3.6666666666666665,4.2,Baixa,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+725,4.2,3.3333333333333335,3.6666666666666665,2.6,2.75,3.6,1.75,2.8,3.2,3.2,Alta,CZ,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+726,4.2,4.5,4.333333333333333,4.2,4.0,1.8,3.25,4.0,2.4,4.6,Baixa,CZ,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+727,4.8,3.8333333333333335,4.5,4.6,4.25,2.0,4.75,4.8,3.6,4.2,Baixa,CZ,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+728,4.4,3.3333333333333335,3.6666666666666665,4.0,4.5,3.2,4.5,3.6,3.5,4.0,Alta,CZ,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+729,3.8,4.0,3.5,4.4,2.75,2.6,3.0,3.2,3.6,3.6,Média,CZ,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 2
+730,4.0,3.6666666666666665,3.8333333333333335,3.8,4.0,2.8,3.75,4.0,3.6,4.0,Média,CZ,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+731,3.6,4.0,3.6666666666666665,2.8,2.5,3.4,1.75,2.2,2.4,4.0,Alta,CZ,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+732,3.8,4.833333333333333,4.333333333333333,4.2,3.75,2.8,3.6666666666666665,3.658333333333333,3.6,5.0,Média,CZ,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+733,3.4,3.5,1.8333333333333333,3.2,1.5,4.2,1.75,2.0,1.8,2.0,Alta,CZ,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+734,4.0,3.3333333333333335,3.5,2.8,3.5,4.0,3.0,2.75,3.6,4.2,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+735,3.0,3.8333333333333335,3.8333333333333335,2.2,4.0,3.0,3.6666666666666665,4.0,3.6,3.8,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+736,4.4,3.8333333333333335,3.5,3.6,3.75,2.6,3.6666666666666665,3.658333333333333,3.6,4.0,Média,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+737,3.6,4.0,3.8333333333333335,3.0,4.5,1.0,4.0,4.0,3.8,3.4,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+738,4.2,4.166666666666667,4.333333333333333,3.6,5.0,1.6,4.5,4.4,5.0,5.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+739,4.8,3.6666666666666665,4.0,3.2,4.25,1.8,4.25,4.4,4.6,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+740,5.0,4.5,4.166666666666667,4.4,4.0,3.8,2.0,3.4,3.0,4.0,Alta,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+741,4.8,3.1666666666666665,1.6666666666666667,3.2,1.0,1.0,1.25,1.0,4.0,2.6,Baixa,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+742,5.0,5.0,5.0,5.0,5.0,5.0,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+743,4.2,4.333333333333333,4.5,3.8,4.75,3.2,4.5,5.0,4.6,5.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 6
+744,3.6,2.6666666666666665,3.5,1.8,3.0,4.0,3.6666666666666665,5.0,3.6,2.25,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+745,4.6,3.3333333333333335,3.0,3.0,3.25,1.6,3.0,2.4,2.8,3.4,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+746,3.8,3.8333333333333335,3.8333333333333335,4.2,4.0,2.4,3.6666666666666665,3.658333333333333,3.6,4.0,Média,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+747,4.8,4.5,5.0,5.0,5.0,1.0,3.5,5.0,4.333333333333333,4.6,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+748,5.0,4.333333333333333,3.1666666666666665,4.2,1.0,2.8,2.5,1.0,1.0,2.0,Média,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+749,5.0,5.0,5.0,5.0,5.0,5.0,3.0,3.0,3.0,3.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+750,4.2,5.0,5.0,5.0,5.0,1.0,3.0,3.25,3.0,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+751,5.0,4.5,5.0,5.0,5.0,1.6,5.0,5.0,4.8,4.2,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+752,3.8,2.6666666666666665,2.5,2.6,1.75,4.2,3.6666666666666665,2.0,1.8,2.0,Alta,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+753,5.0,4.166666666666667,4.333333333333333,4.2,4.75,1.8,4.0,4.0,4.0,3.6,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+754,5.0,3.3333333333333335,3.3333333333333335,3.4,4.0,1.8,3.0,3.0,3.0,3.0,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+755,4.2,3.1666666666666665,3.1666666666666665,3.2,2.25,3.0,2.25,2.0,4.0,2.0,Média,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+756,5.0,3.8333333333333335,3.8333333333333335,3.8,4.5,2.8,4.25,3.8,3.0,4.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+757,4.6,4.333333333333333,3.8333333333333335,3.6,3.75,3.0,4.0,3.5,4.8,4.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+758,5.0,3.8333333333333335,3.6666666666666665,3.4,3.0,1.8,4.0,3.2,4.0,3.6,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+759,4.4,4.166666666666667,3.5,4.2,3.75,1.6,3.6666666666666665,3.0,3.2,4.0,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+760,5.0,4.0,4.0,3.2,4.0,3.2,4.5,3.4,4.2,3.8,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+761,4.0,3.8333333333333335,3.8333333333333335,3.8,3.75,2.2,3.5,4.0,3.0,4.0,Média,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+762,3.2,3.3333333333333335,3.5,2.6,3.75,3.4,5.0,4.0,3.6,4.0,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+763,3.6,4.0,4.0,4.0,4.0,4.0,3.25,4.0,3.2,4.0,Alta,PL,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 4
+764,5.0,5.0,4.333333333333333,5.0,5.0,3.4,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+765,3.8,3.3333333333333335,3.6666666666666665,3.2,3.5,3.4,3.0,3.0,3.6,3.4,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+766,5.0,4.666666666666667,3.6666666666666665,2.8,5.0,2.6,4.666666666666667,4.0,5.0,4.6,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 6
+767,3.8,3.5,3.5,3.4,3.5,3.6,3.0,3.0,3.0,3.0,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+768,5.0,5.0,3.3333333333333335,3.2,4.5,1.2,3.6666666666666665,4.5,4.0,4.25,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+769,3.4,4.666666666666667,4.333333333333333,3.8,4.0,1.0,3.0,3.0,3.0,3.0,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+770,4.4,2.6666666666666665,3.5,3.0,3.75,2.2,4.5,3.6,3.6,3.6,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+771,4.6,3.5,3.6666666666666665,3.4,3.5,2.8,3.6666666666666665,3.0,3.0,3.2,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+772,4.2,3.6666666666666665,4.0,3.2,2.5,1.4,2.25,2.0,1.4,2.75,Baixa,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+773,3.6,3.1666666666666665,3.1666666666666665,3.2,3.5,2.4,3.6666666666666665,3.0,3.4,3.0,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+774,3.4,2.8333333333333335,2.3333333333333335,3.2,3.0,4.0,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+775,4.6,2.5,3.1666666666666665,3.4,4.0,2.0,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 4
+776,4.2,3.1666666666666665,3.0,2.6,3.75,3.2,3.5,3.6,3.2,3.6,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+777,4.6,3.0,3.0,3.2,3.75,3.8,3.0,3.658333333333333,1.4,3.4,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+778,4.6,3.6666666666666665,4.166666666666667,4.0,3.25,4.0,4.5,3.2,4.0,3.4,Alta,PL,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+779,3.2,3.1666666666666665,3.0,3.6,3.0,3.0,3.6666666666666665,3.658333333333333,3.6,4.0,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+780,4.8,3.8333333333333335,4.0,3.2,5.0,1.6,4.333333333333333,3.658333333333333,3.4,4.75,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 1,Perfil 1
+781,3.4,2.8333333333333335,2.5,3.0,2.25,2.8,2.5,3.2,3.2,2.2,Média,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+782,3.2,3.5,3.1666666666666665,2.6,3.25,2.0,2.5,3.4,3.6,3.2,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+783,4.8,4.833333333333333,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+784,3.8,3.3333333333333335,3.5,2.8,4.0,3.2,3.75,4.4,3.8,3.4,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+785,3.8,3.6666666666666665,3.5,3.4,3.25,2.0,2.5,3.2,3.4,3.6,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+786,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,Média,PL,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+787,4.6,4.666666666666667,4.666666666666667,3.4,4.25,3.4,5.0,5.0,5.0,5.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+788,4.4,3.6666666666666665,2.6666666666666665,2.4,2.0,3.0,3.5,3.0,3.6,2.8,Média,PL,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+789,5.0,4.666666666666667,4.5,3.8,5.0,4.2,4.0,3.0,2.8,3.2,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+790,5.0,5.0,4.166666666666667,4.0,2.75,4.8,4.0,1.4,1.25,3.6,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+791,3.8,3.1666666666666665,2.0,2.8,1.0,1.4,3.0,1.4,2.4,1.4,Baixa,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+792,4.0,2.6666666666666665,3.3333333333333335,3.2,3.0,4.0,3.0,3.0,3.0,3.0,Alta,PL,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+793,4.2,3.1666666666666665,3.5,3.0,4.0,1.8,3.6666666666666665,3.658333333333333,3.8,2.75,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+794,4.0,4.333333333333333,3.8333333333333335,4.2,3.5,2.2,4.0,3.0,3.4,3.4,Média,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+795,3.4,3.3333333333333335,3.8333333333333335,4.0,4.25,3.4,3.25,3.6,3.4,3.2,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+796,4.0,3.6666666666666665,3.8333333333333335,3.4,3.25,2.2,3.0,3.4,3.0,4.4,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+797,4.6,4.333333333333333,3.5,3.4,3.25,2.0,3.0,3.0,2.8,2.8,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+798,4.0,2.0,3.1666666666666665,2.2,2.0,1.2,3.25,2.4,4.0,2.0,Baixa,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+799,4.4,4.666666666666667,4.0,4.2,3.5,1.2,5.0,3.8,5.0,5.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+800,5.0,4.5,3.6666666666666665,4.4,3.5,1.6,3.6666666666666665,3.5,3.5,3.6,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+801,4.8,3.8333333333333335,4.833333333333333,4.2,5.0,1.8,4.75,4.0,4.6,5.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+802,4.0,3.8333333333333335,4.0,3.4,3.75,1.4,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+803,4.2,3.3333333333333335,3.5,2.8,3.75,1.4,3.75,4.0,4.4,4.0,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+804,4.4,3.3333333333333335,3.5,3.2,3.0,1.8,4.0,4.0,4.0,4.0,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+805,3.8,3.1666666666666665,3.0,3.2,1.5,1.0,3.5,2.0,5.0,1.0,Baixa,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+806,3.6,4.0,3.3333333333333335,4.2,4.0,1.8,3.6666666666666665,4.0,3.6,3.75,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+807,4.8,3.6666666666666665,4.5,3.6,4.5,3.0,4.25,4.8,3.4,3.4,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+808,4.6,3.5,4.5,3.6,4.75,1.8,5.0,4.0,3.6,5.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+809,4.4,3.8333333333333335,3.6666666666666665,4.0,3.75,2.4,4.25,3.4,2.8,3.0,Média,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+810,5.0,4.166666666666667,3.8333333333333335,3.6,4.0,2.0,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+811,4.6,3.6666666666666665,3.6666666666666665,3.4,3.75,2.0,3.25,3.2,3.5,3.75,Baixa,PL,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+812,4.0,2.3333333333333335,3.8333333333333335,3.6,2.5,4.2,3.0,3.0,2.6666666666666665,2.8,Alta,PL,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+813,4.8,4.333333333333333,4.833333333333333,4.8,4.75,2.0,5.0,5.0,5.0,5.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+814,3.6,3.6666666666666665,3.3333333333333335,4.0,3.5,2.2,3.5,3.3333333333333335,3.6,3.4,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+815,4.8,4.833333333333333,4.166666666666667,2.2,4.75,1.8,5.0,5.0,5.0,4.4,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+816,4.6,5.0,4.833333333333333,5.0,5.0,3.0,5.0,4.0,4.0,3.8,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+817,3.8,4.166666666666667,4.666666666666667,4.6,4.25,4.2,4.25,4.8,5.0,4.6,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+818,4.6,5.0,5.0,5.0,5.0,4.4,4.666666666666667,5.0,5.0,3.8,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+819,5.0,5.0,4.5,4.6,4.75,1.2,5.0,5.0,5.0,5.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+820,4.8,4.666666666666667,4.166666666666667,4.8,5.0,1.6,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+821,3.0,3.1666666666666665,2.1666666666666665,4.2,2.75,2.6,3.6666666666666665,3.658333333333333,3.6,4.0,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+822,5.0,4.333333333333333,4.166666666666667,4.0,4.75,1.0,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+823,4.4,3.8333333333333335,3.8333333333333335,3.8,3.0,2.4,4.0,4.0,3.6,4.0,Média,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+824,3.6,4.0,3.5,4.0,4.0,1.8,3.6666666666666665,3.5,4.5,4.0,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+825,4.2,3.5,3.1666666666666665,3.8,3.5,3.8,3.0,3.0,3.2,3.5,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+826,4.2,4.166666666666667,4.166666666666667,3.0,4.5,2.2,3.75,4.2,4.4,3.2,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+827,4.0,4.0,3.8333333333333335,3.4,2.25,1.2,3.0,2.8,3.0,2.0,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+828,4.6,4.5,4.333333333333333,4.6,4.75,3.2,4.0,3.8,3.25,4.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+829,4.8,4.5,4.333333333333333,4.6,4.0,1.0,4.333333333333333,4.0,3.6,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+830,4.2,4.833333333333333,5.0,4.8,5.0,1.4,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+831,2.0,3.5,2.0,4.2,3.5,2.4,3.6666666666666665,3.658333333333333,3.6,4.0,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+832,5.0,4.666666666666667,3.8333333333333335,3.4,3.75,1.4,3.6666666666666665,3.2,3.8,3.4,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+833,4.4,3.6666666666666665,3.5,3.4,4.0,2.2,3.6666666666666665,3.658333333333333,3.6,4.0,Média,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+834,4.0,4.0,3.5,3.8,4.25,2.4,3.6666666666666665,3.658333333333333,3.6,4.0,Média,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+835,5.0,4.666666666666667,4.666666666666667,4.2,4.25,2.2,3.6666666666666665,3.658333333333333,3.6,4.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+836,4.2,2.6666666666666665,4.0,3.4,5.0,3.6,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,PL,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 4
+837,4.0,4.666666666666667,3.0,3.0,3.25,3.2,4.333333333333333,4.6,4.6,4.0,Alta,PL,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+838,3.4,3.6666666666666665,1.6666666666666667,2.6,1.75,1.2,1.5,1.4,2.2,1.6,Baixa,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+839,4.8,4.333333333333333,3.5,3.4,4.5,2.6,3.6666666666666665,3.658333333333333,3.6,3.6,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+840,3.2,3.6666666666666665,4.0,3.8,3.5,3.2,4.75,3.4,3.6,3.4,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+841,4.0,3.8333333333333335,4.0,4.2,4.5,4.0,4.666666666666667,5.0,4.5,3.4,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+842,4.2,2.6666666666666665,3.8333333333333335,3.6,3.75,3.0,3.5,3.0,3.0,3.0,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+843,4.8,4.5,4.666666666666667,4.4,5.0,2.2,4.0,5.0,5.0,5.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+844,4.6,3.0,3.5,3.8,4.0,3.8,4.0,3.658333333333333,4.2,3.6,Alta,PL,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+845,5.0,4.0,3.8333333333333335,4.0,3.5,3.4,3.5,3.658333333333333,3.6,3.2,Alta,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+846,4.8,4.5,4.166666666666667,5.0,4.75,3.4,3.0,3.0,3.0,3.6666666666666665,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 2
+847,5.0,3.8333333333333335,4.666666666666667,4.0,3.75,2.4,3.6666666666666665,3.658333333333333,3.6,4.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+848,4.0,3.3333333333333335,4.333333333333333,3.2,5.0,3.8,4.666666666666667,4.666666666666667,4.0,4.2,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+849,4.2,4.166666666666667,2.5,4.4,3.25,4.8,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 5,Perfil 4
+850,4.2,3.5,2.3333333333333335,3.6,2.0,5.0,3.6666666666666665,3.658333333333333,3.6,2.0,Alta,PL,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+851,3.8,3.8333333333333335,3.0,3.6,4.0,1.6,2.75,3.2,4.0,3.6,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+852,3.6,4.0,3.8333333333333335,2.4,3.25,4.0,3.25,3.0,4.0,3.6,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+853,4.4,3.5,3.6666666666666665,3.4,3.0,2.0,4.0,3.6,3.0,3.0,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+854,3.8,4.166666666666667,3.0,3.4,3.75,1.4,3.6666666666666665,4.0,4.25,4.25,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+855,4.6,3.5,3.5,3.4,3.75,2.6,3.6666666666666665,3.0,3.6,4.0,Média,PL,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+856,3.8,3.0,3.3333333333333335,3.8,3.5,3.6,3.3333333333333335,3.658333333333333,3.6,4.0,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+857,4.8,4.0,3.6666666666666665,3.6,4.0,1.0,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+858,5.0,5.0,5.0,5.0,5.0,1.0,5.0,5.0,4.8,5.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+859,4.4,3.5,3.3333333333333335,3.6,3.0,3.4,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+860,4.0,3.6666666666666665,3.1666666666666665,3.4,3.5,1.8,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+861,5.0,4.333333333333333,4.5,4.0,5.0,3.2,3.0,3.6,4.0,3.6,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+862,3.2,3.0,1.0,3.2,3.0,5.0,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,PL,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 4
+863,4.2,5.0,4.166666666666667,3.8,3.25,3.4,4.0,4.0,3.6,4.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+864,4.8,4.666666666666667,4.833333333333333,4.4,5.0,1.2,5.0,5.0,5.0,5.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+865,4.6,3.8333333333333335,4.5,4.8,5.0,2.8,5.0,5.0,5.0,4.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+866,4.4,4.333333333333333,4.166666666666667,4.4,4.75,2.4,5.0,4.4,4.0,4.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+867,4.0,4.166666666666667,3.6666666666666665,3.4,3.0,1.2,3.75,3.6,4.0,3.6,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+868,4.4,4.0,3.8333333333333335,4.0,4.75,4.4,5.0,3.4,3.0,3.0,Alta,PL,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+869,4.0,3.5,3.6666666666666665,3.8,4.0,1.2,3.25,3.8,3.6,3.25,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+870,5.0,5.0,5.0,4.6,4.5,1.6,3.75,3.658333333333333,3.4,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+871,5.0,5.0,5.0,5.0,5.0,1.6,4.0,5.0,5.0,5.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+872,4.4,3.6666666666666665,3.5,3.6,4.5,3.0,4.75,4.8,4.6,4.4,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+873,4.2,4.333333333333333,4.0,5.0,4.75,2.2,4.666666666666667,3.658333333333333,4.6,4.666666666666667,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+874,4.6,4.0,3.3333333333333335,3.6,3.5,1.6,3.6666666666666665,3.658333333333333,4.0,3.6,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+875,4.8,4.333333333333333,4.166666666666667,4.2,4.75,2.2,4.666666666666667,5.0,3.6,4.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+876,4.8,4.666666666666667,3.8333333333333335,3.4,4.5,1.6,3.6666666666666665,3.658333333333333,3.6,3.8,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+877,4.2,3.0,3.0,2.4,4.25,1.0,5.0,2.6,4.0,2.6,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+878,3.8,3.8333333333333335,2.6666666666666665,4.4,3.25,2.0,4.25,3.2,3.0,2.8,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+879,3.6,3.5,2.8333333333333335,3.4,3.75,2.2,3.6666666666666665,4.0,3.0,4.0,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+880,3.4,3.3333333333333335,4.0,3.4,3.75,2.2,4.333333333333333,4.0,3.75,4.5,Média,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 4
+881,4.4,4.5,4.0,5.0,5.0,1.6,3.6666666666666665,4.5,4.8,5.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+882,4.4,4.5,4.666666666666667,4.4,5.0,1.6,5.0,4.333333333333333,4.0,5.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+883,4.6,4.333333333333333,4.666666666666667,4.2,5.0,1.4,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+884,1.0,1.0,2.0,2.8,4.25,4.2,5.0,3.8,4.0,4.5,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+885,5.0,5.0,3.6666666666666665,4.2,4.25,1.0,5.0,3.658333333333333,3.6,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+886,4.6,4.0,3.6666666666666665,5.0,5.0,1.0,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+887,3.8,4.0,4.166666666666667,3.2,4.25,1.6,3.0,3.0,3.4,3.6,Baixa,PL,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+888,4.8,4.333333333333333,4.666666666666667,4.0,4.5,1.0,4.0,4.6,5.0,4.2,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+889,4.8,4.666666666666667,4.166666666666667,4.8,5.0,1.0,3.6666666666666665,3.658333333333333,3.8,5.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+890,3.8,4.0,4.333333333333333,4.0,4.0,3.8,4.0,3.2,4.0,3.4,Alta,PL,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+891,4.6,4.166666666666667,4.166666666666667,3.8,4.25,2.6,4.0,4.0,4.2,4.2,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+892,4.0,4.5,3.3333333333333335,2.6,3.75,2.2,3.0,3.658333333333333,4.0,2.0,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+893,3.0,3.8333333333333335,3.8333333333333335,4.0,4.5,3.6,4.25,4.4,3.8,4.25,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+894,4.4,4.333333333333333,3.3333333333333335,3.8,4.5,1.0,4.0,3.8,4.0,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+895,5.0,4.5,4.166666666666667,4.2,4.0,1.6,5.0,4.333333333333333,3.0,4.2,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+896,4.4,3.3333333333333335,3.6666666666666665,3.4,3.75,1.2,3.3333333333333335,4.0,3.2,3.4,Baixa,PL,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+897,3.8,4.833333333333333,4.5,3.6,2.75,1.2,4.5,5.0,4.4,4.8,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+898,4.8,4.166666666666667,5.0,4.8,4.5,2.0,4.0,4.0,4.0,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+899,4.2,3.5,3.0,2.6,2.5,1.4,2.75,3.75,4.0,3.4,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+900,3.6,3.8333333333333335,3.6666666666666665,3.8,4.0,1.6,3.75,3.8,2.8,3.8,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+901,4.0,4.0,3.5,4.0,4.0,2.2,3.75,3.0,3.0,3.0,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+902,4.6,3.5,3.0,3.8,3.0,3.0,4.25,3.0,3.0,3.4,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+903,4.0,3.6666666666666665,3.8333333333333335,3.8,4.25,2.0,3.6666666666666665,3.658333333333333,3.6,3.25,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+904,3.6,4.5,3.8333333333333335,4.2,3.75,1.6,4.25,4.2,3.2,3.2,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+905,3.6,4.833333333333333,4.166666666666667,3.8,3.75,2.0,5.0,3.0,3.6,4.4,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+906,5.0,4.0,4.333333333333333,3.4,3.75,1.6,3.6666666666666665,3.658333333333333,3.6,5.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+907,4.8,4.666666666666667,4.833333333333333,4.8,4.5,1.4,3.6666666666666665,3.658333333333333,3.6,4.4,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+908,5.0,3.6666666666666665,3.5,3.4,4.25,2.2,3.6666666666666665,3.658333333333333,3.6,4.0,Média,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+909,4.0,3.3333333333333335,3.3333333333333335,2.6,3.0,3.0,2.6666666666666665,3.0,3.6,2.0,Média,PL,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+910,4.0,3.1666666666666665,2.8333333333333335,3.4,3.75,2.2,4.333333333333333,3.5,3.8,3.6,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+911,2.0,1.6666666666666667,3.5,2.2,3.0,2.0,3.25,2.8,3.2,2.8,Baixa,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+912,3.6,3.6666666666666665,3.5,3.0,4.25,3.4,3.0,3.0,3.2,3.6,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+913,5.0,5.0,5.0,5.0,5.0,5.0,3.6666666666666665,3.658333333333333,3.6,5.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+914,4.0,3.0,2.3333333333333335,2.8,2.5,2.0,2.0,2.0,3.0,2.4,Baixa,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+915,3.8,4.333333333333333,3.8333333333333335,3.0,3.75,3.2,3.5,4.2,3.6,4.0,Alta,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 4
+916,4.0,4.0,4.666666666666667,4.2,3.75,2.2,4.25,4.2,3.0,4.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+917,4.8,2.5,1.5,2.6,1.5,5.0,1.0,1.0,3.6,1.0,Alta,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+918,4.8,4.666666666666667,4.166666666666667,4.4,5.0,1.4,5.0,4.666666666666667,5.0,4.8,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+919,4.2,4.333333333333333,4.5,5.0,4.5,1.6,4.75,4.4,3.6,4.666666666666667,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+920,4.0,4.666666666666667,3.3333333333333335,3.4,1.75,1.8,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+921,5.0,4.833333333333333,4.666666666666667,4.0,4.75,1.6,4.0,3.5,5.0,5.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+922,4.4,4.166666666666667,4.0,3.6,4.25,3.4,4.5,3.2,3.2,3.8,Alta,PL,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+923,4.4,4.0,4.166666666666667,3.6,4.25,3.0,4.25,4.0,4.2,5.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+924,3.8,2.6666666666666665,3.6666666666666665,3.4,3.25,3.0,3.6666666666666665,1.5,2.75,3.4,Média,PL,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+925,5.0,5.0,5.0,5.0,5.0,1.0,5.0,5.0,5.0,5.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+926,4.0,3.0,4.0,3.4,5.0,3.4,3.25,3.8,2.5,3.8,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+927,4.4,4.166666666666667,3.5,3.8,3.5,1.8,3.75,3.8,4.0,3.8,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+928,3.8,3.5,4.833333333333333,4.2,4.75,3.6,4.5,5.0,4.0,4.2,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+929,4.8,4.5,3.5,3.2,3.5,1.8,3.0,4.0,4.0,3.6,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+930,3.4,3.1666666666666665,3.6666666666666665,2.8,3.0,2.2,3.6666666666666665,3.658333333333333,3.6,4.0,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+931,5.0,4.333333333333333,4.333333333333333,3.6,4.5,1.0,3.75,3.6,3.6,4.8,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+932,4.4,4.5,4.166666666666667,4.4,4.25,2.2,3.5,3.8,4.2,4.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+933,5.0,5.0,2.6666666666666665,4.6,2.75,1.0,3.6666666666666665,3.658333333333333,4.2,5.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+934,4.0,2.5,3.6666666666666665,3.4,4.25,4.2,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+935,4.6,4.333333333333333,3.6666666666666665,3.4,3.25,1.2,3.0,3.0,3.0,3.6,Baixa,PL,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+936,4.8,4.166666666666667,4.166666666666667,3.4,4.75,3.0,3.75,3.8,4.0,5.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+937,4.4,4.5,4.666666666666667,4.2,4.75,1.0,4.5,4.333333333333333,4.0,4.2,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+938,4.2,4.0,4.0,3.6,4.5,1.4,4.0,4.0,4.2,3.8,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+939,4.4,4.5,4.666666666666667,4.0,4.5,1.2,3.0,3.8,3.4,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+940,4.8,4.333333333333333,4.0,4.0,5.0,2.2,3.6666666666666665,3.658333333333333,3.6,5.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+941,3.2,3.8333333333333335,2.8333333333333335,3.8,3.25,1.0,3.5,3.2,3.6,4.4,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+942,4.4,3.1666666666666665,2.6666666666666665,3.8,3.5,1.2,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+943,4.8,5.0,4.333333333333333,4.2,4.75,1.2,4.75,4.4,4.2,5.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+944,4.0,4.5,4.833333333333333,3.2,4.75,1.0,4.5,3.8,4.0,4.4,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+945,3.6,4.666666666666667,4.5,4.4,4.25,4.8,3.75,4.4,2.8,4.2,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+946,3.8,3.8333333333333335,4.0,3.6,3.75,2.4,3.75,3.6,3.0,3.8,Média,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+947,5.0,5.0,4.666666666666667,3.6,3.5,3.0,4.333333333333333,2.8,4.0,4.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+948,3.8,4.166666666666667,3.3333333333333335,3.0,3.75,2.4,3.5,3.2,3.0,4.0,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+949,4.4,4.0,4.166666666666667,4.0,4.0,2.0,5.0,5.0,5.0,5.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+950,3.6,2.3333333333333335,2.8333333333333335,2.2,2.25,3.8,3.0,1.8,3.0,1.2,Alta,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+951,1.0,1.3333333333333333,1.1666666666666667,1.0,1.0,1.0,1.0,1.0,1.0,1.0,Baixa,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+952,5.0,4.0,4.166666666666667,4.0,3.5,2.0,4.0,4.0,4.0,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+953,4.2,3.5,4.0,5.0,3.25,2.2,4.0,3.4,4.0,3.8,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+954,3.4,2.6666666666666665,3.5,3.0,3.5,5.0,3.0,3.0,3.0,3.0,Alta,PL,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+955,4.2,3.0,3.3333333333333335,3.0,2.75,3.4,3.6666666666666665,3.0,3.2,3.4,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+956,3.0,3.3333333333333335,3.3333333333333335,3.6,3.75,1.6,3.5,3.2,3.2,4.0,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+957,4.6,3.6666666666666665,4.0,3.4,4.0,3.6,3.25,3.4,4.0,4.2,Alta,PL,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+958,3.6,4.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,4.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+959,3.4,3.5,2.8333333333333335,3.0,3.5,3.0,3.0,3.0,3.0,3.0,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+960,4.8,3.1666666666666665,3.3333333333333335,4.2,4.5,4.4,4.75,4.0,4.2,4.4,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+961,3.8,4.166666666666667,4.166666666666667,4.0,3.75,3.2,5.0,3.6,4.0,4.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+962,5.0,4.5,4.0,3.8,4.5,4.6,2.75,4.0,4.0,4.2,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+963,5.0,4.5,3.6666666666666665,5.0,3.0,2.8,4.25,4.0,3.8,4.2,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+964,4.2,3.8333333333333335,4.0,3.2,3.75,3.8,3.5,3.8,4.0,4.0,Alta,PL,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+965,4.2,3.6666666666666665,3.8333333333333335,4.4,3.75,3.0,5.0,3.4,4.2,4.2,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+966,4.6,3.8333333333333335,4.0,3.6,4.25,2.4,3.25,3.2,2.8,4.6,Média,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+967,4.4,3.8333333333333335,3.3333333333333335,4.0,2.5,2.4,4.0,3.2,4.0,3.8,Média,PL,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+968,4.4,3.8333333333333335,3.8333333333333335,3.8,3.5,2.8,4.0,3.6666666666666665,3.0,3.4,Média,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+969,1.6,1.1666666666666667,1.5,2.0,2.0,2.0,2.0,2.0,2.0,2.0,Baixa,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+970,4.0,3.6666666666666665,3.6666666666666665,3.6,4.0,2.8,3.0,3.0,3.0,3.6666666666666665,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+971,3.6,2.3333333333333335,2.3333333333333335,2.2,1.5,3.4,3.6666666666666665,3.0,3.0,3.0,Alta,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+972,5.0,4.5,3.6666666666666665,4.2,3.5,2.0,3.0,4.0,3.6,3.6,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+973,4.2,3.8333333333333335,3.5,3.6,2.0,5.0,2.0,1.0,3.6,1.6,Alta,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+974,4.0,4.0,3.3333333333333335,3.6,3.5,3.0,3.6666666666666665,3.0,3.0,3.0,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+975,5.0,5.0,5.0,5.0,5.0,4.0,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+976,5.0,4.833333333333333,5.0,5.0,5.0,3.0,3.6666666666666665,3.0,3.6,4.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+977,4.2,4.333333333333333,3.5,4.0,4.75,2.4,3.0,4.2,5.0,5.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+978,3.2,3.0,3.0,2.6,3.25,3.2,3.0,3.0,3.8,2.8,Alta,PL,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+979,4.8,4.5,4.166666666666667,3.2,4.75,1.0,4.25,3.2,4.8,4.333333333333333,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+980,4.2,4.0,3.1666666666666665,2.8,3.5,2.6,2.3333333333333335,3.658333333333333,3.2,3.0,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+981,4.4,4.166666666666667,4.333333333333333,3.8,4.25,4.2,3.6666666666666665,5.0,3.6,5.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+982,5.0,4.333333333333333,2.6666666666666665,3.4,2.75,2.4,3.0,3.0,3.4,3.8,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+983,4.2,3.0,3.3333333333333335,3.4,3.5,2.2,4.0,3.6666666666666665,4.0,3.6,Média,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+984,4.6,4.166666666666667,4.166666666666667,3.4,4.5,3.4,4.5,3.3333333333333335,3.8,4.6,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+985,4.4,4.833333333333333,4.666666666666667,4.0,4.75,2.0,4.333333333333333,4.0,3.6,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+986,4.8,4.166666666666667,4.5,3.4,4.25,2.4,4.0,4.0,3.75,4.2,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+987,4.6,4.0,4.0,4.0,4.25,3.0,3.25,4.5,3.8,4.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+988,4.8,3.8333333333333335,5.0,3.6,5.0,3.8,4.333333333333333,4.333333333333333,4.25,5.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+989,4.2,3.3333333333333335,3.8333333333333335,3.2,3.5,2.0,3.3333333333333335,3.658333333333333,4.0,4.0,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+990,3.6,3.8333333333333335,4.166666666666667,3.0,5.0,2.8,3.3333333333333335,4.5,5.0,4.6,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+991,4.8,4.833333333333333,4.5,4.6,4.75,3.0,4.0,5.0,4.0,4.4,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+992,4.6,3.5,3.1666666666666665,3.8,3.25,1.4,3.6666666666666665,3.658333333333333,2.0,3.8,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 2
+993,4.0,4.5,4.666666666666667,3.4,4.75,2.8,4.333333333333333,4.333333333333333,3.6,4.8,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+994,4.8,4.666666666666667,4.666666666666667,3.4,4.25,3.4,3.25,2.8,3.8,3.8,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+995,5.0,4.166666666666667,5.0,5.0,5.0,3.8,4.75,4.75,5.0,5.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 6
+996,4.2,3.6666666666666665,3.5,3.2,3.25,3.6,3.0,3.0,3.0,3.0,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+997,1.2,1.0,1.3333333333333333,4.0,4.0,4.0,5.0,5.0,5.0,5.0,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+998,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,Média,PL,Perfil 2,Ansiosos e Resistentes,Perfil 3,Perfil 3,Perfil 3
+999,4.4,4.5,5.0,5.0,5.0,2.0,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1000,5.0,5.0,4.5,3.8,5.0,2.8,4.666666666666667,5.0,4.5,4.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1001,3.8,4.0,3.8333333333333335,4.4,4.0,2.0,4.0,4.0,4.0,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+1002,4.2,5.0,5.0,4.8,5.0,5.0,5.0,4.6,5.0,5.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+1003,5.0,3.8333333333333335,4.0,4.0,4.5,4.8,3.5,4.0,5.0,4.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+1004,5.0,4.333333333333333,4.166666666666667,5.0,4.25,1.0,4.0,3.0,4.0,3.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 1,Perfil 1
+1005,4.2,4.333333333333333,3.8333333333333335,3.6,2.75,1.8,3.5,3.4,3.8,3.6,Baixa,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+1006,4.0,3.8333333333333335,3.8333333333333335,4.2,4.0,2.2,3.75,3.8,4.0,4.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+1007,3.6,3.8333333333333335,4.0,3.8,3.75,3.2,2.25,3.0,2.0,3.0,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+1008,4.6,4.5,5.0,4.0,5.0,4.2,3.25,4.0,4.2,4.2,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+1009,2.0,1.0,1.3333333333333333,1.6,1.5,2.0,3.6666666666666665,2.3333333333333335,1.0,5.0,Baixa,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+1010,4.6,4.333333333333333,4.166666666666667,3.4,4.0,3.4,3.3333333333333335,4.333333333333333,3.6,4.6,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+1011,4.6,4.166666666666667,4.166666666666667,4.0,5.0,1.6,4.0,4.5,3.8,4.4,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1012,4.2,4.666666666666667,4.333333333333333,4.6,4.0,2.0,3.75,4.0,4.0,4.2,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1013,4.2,4.5,4.666666666666667,4.6,3.25,2.6,4.0,5.0,4.333333333333333,4.75,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1014,5.0,4.666666666666667,4.666666666666667,4.2,5.0,2.4,5.0,4.0,3.6,5.0,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1015,4.0,4.333333333333333,4.5,4.4,4.5,2.2,3.0,3.2,3.4,3.8,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+1016,4.2,3.1666666666666665,3.0,2.8,3.75,3.6,4.0,4.0,3.2,4.4,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1017,5.0,5.0,4.0,3.4,4.5,4.8,4.25,5.0,4.8,5.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+1018,4.4,3.5,3.8333333333333335,3.0,3.25,5.0,3.6666666666666665,3.658333333333333,3.4,3.0,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1019,4.0,3.3333333333333335,2.5,3.6,3.0,2.0,3.6666666666666665,3.658333333333333,3.6,2.8,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1020,5.0,4.666666666666667,4.666666666666667,4.4,4.75,2.6,4.0,3.0,3.4,4.2,Média,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1021,4.6,4.5,4.833333333333333,4.6,4.0,2.0,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1022,4.2,4.0,4.166666666666667,4.8,3.75,2.0,5.0,3.8,4.0,4.75,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1023,3.6,3.8333333333333335,3.8333333333333335,3.6,4.25,3.8,3.0,3.4,3.0,3.8,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1024,3.8,2.8333333333333335,3.6666666666666665,2.8,3.75,1.6,4.0,3.4,4.6,3.8,Baixa,PL,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 4
+1025,3.4,3.5,3.1666666666666665,3.0,3.5,4.0,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1026,4.6,3.0,3.1666666666666665,3.2,2.25,3.8,3.6666666666666665,3.6666666666666665,3.6,3.0,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1027,3.4,3.8333333333333335,4.166666666666667,4.0,3.75,2.6,4.333333333333333,3.6666666666666665,3.6,3.8,Média,PL,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+1028,5.0,4.0,4.666666666666667,4.8,5.0,2.0,4.5,4.0,4.4,4.8,Baixa,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1029,4.8,3.5,3.6666666666666665,3.8,3.5,3.2,4.75,3.8,5.0,5.0,Alta,PL,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+1030,3.0,3.8333333333333335,3.5,3.6,2.75,3.8,1.75,2.8,3.4,2.0,Alta,PL,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+1031,3.4,5.0,2.0,4.8,3.5,3.2,3.25,3.4,4.0,2.6,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1032,4.0,3.1666666666666665,3.3333333333333335,3.4,2.25,3.4,4.0,3.0,3.6,2.5,Alta,PL,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+1033,4.0,4.166666666666667,3.3333333333333335,3.8,3.25,3.6,3.25,3.0,3.2,3.4,Alta,ID,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1034,5.0,4.0,4.5,5.0,4.75,4.4,3.6666666666666665,5.0,4.4,5.0,Alta,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+1035,4.6,3.8333333333333335,3.5,3.8,3.0,4.0,3.5,3.8,3.0,4.0,Alta,ID,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1036,4.0,3.8333333333333335,3.8333333333333335,4.0,4.0,3.0,3.5,3.0,3.6,3.6,Média,ID,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+1037,5.0,5.0,5.0,5.0,5.0,1.0,5.0,5.0,5.0,5.0,Baixa,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1038,4.2,3.3333333333333335,3.1666666666666665,3.8,3.75,3.6,3.75,4.0,3.6,3.8,Alta,TR,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1039,3.8,4.333333333333333,4.166666666666667,3.6,4.5,2.6,3.25,3.0,3.4,4.4,Média,TR,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+1040,4.6,4.666666666666667,4.333333333333333,4.2,3.5,2.4,3.75,3.6,3.2,5.0,Média,TR,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+1041,3.2,4.0,4.166666666666667,3.6,3.25,2.6,3.5,3.0,3.8,4.0,Média,ID,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 4
+1042,4.8,4.333333333333333,4.333333333333333,4.8,4.0,2.4,4.0,4.4,3.8,5.0,Média,TR,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1043,4.0,3.5,3.6666666666666665,4.2,3.25,3.4,2.75,3.2,2.6,3.6,Alta,ID,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1044,3.8,3.5,3.3333333333333335,4.2,4.5,4.0,3.75,4.2,2.8,3.3333333333333335,Alta,ID,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1045,4.8,5.0,3.5,3.8,3.75,3.0,3.5,4.0,2.8,4.0,Média,ID,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+1046,4.2,4.666666666666667,5.0,5.0,5.0,2.2,5.0,5.0,5.0,4.6,Média,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1047,4.6,3.5,3.6666666666666665,4.2,3.0,2.2,4.0,3.8,3.4,3.8,Média,ID,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+1048,5.0,4.333333333333333,5.0,4.4,4.75,4.6,5.0,4.4,5.0,5.0,Alta,TR,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+1049,5.0,5.0,5.0,4.6,5.0,1.0,4.5,5.0,4.0,5.0,Baixa,TR,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1050,3.4,3.1666666666666665,3.0,2.8,3.0,3.0,3.3333333333333335,3.658333333333333,3.2,3.0,Média,LT,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1051,3.4,3.5,3.6666666666666665,3.0,4.25,1.0,3.0,3.0,3.0,3.4,Baixa,LT,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 2
+1052,4.2,3.6666666666666665,3.5,3.4,3.0,2.6,3.5,3.8,3.4,4.2,Média,LT,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 4
+1053,4.2,4.833333333333333,4.333333333333333,3.4,3.75,2.6,4.0,4.0,4.6,4.8,Média,LT,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 6
+1054,3.8,3.6666666666666665,4.333333333333333,4.4,4.0,2.4,4.0,4.2,3.4,4.0,Média,LT,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+1055,4.6,4.5,4.5,4.4,5.0,2.0,5.0,5.0,5.0,5.0,Baixa,LT,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1056,3.6,3.8333333333333335,4.333333333333333,4.2,4.5,2.0,3.5,4.4,4.6,4.4,Baixa,LT,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1057,4.8,4.333333333333333,4.0,3.8,4.75,3.6,4.25,3.6,3.8,4.0,Alta,LT,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+1058,5.0,4.5,4.0,4.0,4.5,2.6,3.6666666666666665,3.658333333333333,3.6,4.6,Média,LT,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 6
+1059,3.8,4.666666666666667,3.5,4.8,4.0,2.4,3.25,3.0,3.6,3.2,Média,LT,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+1060,4.6,4.166666666666667,4.5,3.4,3.25,4.0,4.0,4.0,3.3333333333333335,4.4,Alta,LT,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+1061,3.4,2.1666666666666665,2.0,2.0,3.0,3.2,3.0,2.8,3.0,3.0,Alta,LT,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+1062,4.2,3.3333333333333335,4.166666666666667,3.6,4.0,3.2,4.0,3.8,4.2,4.0,Alta,LT,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+1063,4.4,4.333333333333333,4.166666666666667,3.2,3.75,1.4,4.0,4.0,4.8,4.0,Baixa,LT,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 1,Perfil 1
+1064,5.0,4.0,4.333333333333333,4.2,3.5,2.6,3.75,3.8,3.8,4.2,Média,LT,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+1065,5.0,4.333333333333333,4.0,4.4,4.25,2.4,5.0,3.658333333333333,3.6,4.4,Média,LT,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1066,3.8,3.8333333333333335,3.6666666666666665,3.8,3.25,3.4,3.25,3.6,2.8,3.4,Alta,LT,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1067,3.8,3.3333333333333335,3.1666666666666665,4.0,2.75,2.6,3.0,2.6,3.0,2.8,Média,LT,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 3
+1068,4.2,4.5,4.0,4.6,3.75,2.4,3.6666666666666665,5.0,3.6,4.6,Média,LT,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1069,4.2,4.333333333333333,4.5,5.0,4.5,2.8,5.0,5.0,4.8,4.0,Média,LT,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1070,3.8,2.5,2.0,2.0,2.5,2.4,3.6666666666666665,3.658333333333333,3.6,1.6,Média,FR,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+1071,4.2,3.6666666666666665,3.6666666666666665,3.6,3.75,2.4,3.5,4.0,3.6,4.0,Média,LT,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+1072,4.0,3.6666666666666665,4.166666666666667,3.6,4.25,3.0,4.0,4.4,4.0,3.8,Média,LT,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+1073,3.8,3.1666666666666665,3.3333333333333335,2.8,3.25,3.0,4.333333333333333,3.8,4.0,3.6,Média,FR,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1074,3.4,3.5,3.1666666666666665,3.8,3.5,2.2,4.0,3.0,3.6,3.5,Média,FR,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1075,4.4,4.333333333333333,4.0,3.8,4.25,2.0,3.6666666666666665,3.658333333333333,3.6,4.0,Baixa,LT,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+1076,4.2,4.333333333333333,4.5,3.8,4.5,2.8,3.5,3.2,3.4,4.0,Média,LT,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+1077,4.6,4.666666666666667,4.5,4.6,4.0,4.4,4.5,4.2,4.4,4.8,Alta,LT,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+1078,3.6,4.5,3.6666666666666665,3.8,3.5,3.6,4.5,4.0,4.0,4.2,Alta,ID,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+1079,5.0,4.833333333333333,4.0,4.0,4.0,4.0,5.0,5.0,5.0,5.0,Alta,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+1080,4.2,3.6666666666666665,4.166666666666667,4.2,3.0,2.6,4.0,4.0,4.0,4.0,Média,ID,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+1081,5.0,4.0,4.5,4.0,4.25,3.0,4.0,3.8,4.4,4.8,Média,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+1082,5.0,5.0,5.0,5.0,5.0,4.0,3.6666666666666665,3.658333333333333,3.6,4.0,Alta,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+1083,4.4,4.5,4.0,3.6,3.25,2.6,5.0,3.6,4.8,3.8,Média,ID,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+1084,2.0,1.8333333333333333,2.0,2.0,2.0,2.0,2.0,2.0,2.0,2.0,Baixa,ID,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+1085,4.0,4.0,3.3333333333333335,3.2,4.0,3.0,3.0,3.0,3.0,3.0,Média,ID,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1086,3.4,3.6666666666666665,3.8333333333333335,4.0,3.75,3.6,2.5,3.0,3.0,3.8,Alta,ID,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1087,4.0,3.5,4.0,4.0,4.0,2.0,4.0,4.0,3.8,4.0,Baixa,ID,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+1088,1.0,1.0,1.0,1.0,1.0,2.4,1.0,1.4,1.8,1.0,Média,ID,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+1089,4.0,4.0,4.0,4.0,4.0,3.2,4.25,4.0,4.0,3.8,Alta,ID,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+1090,4.8,4.5,4.666666666666667,4.6,4.0,4.2,4.0,3.8,3.6,4.0,Alta,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+1091,3.6,4.0,3.6666666666666665,3.8,3.75,2.2,4.75,4.2,4.2,3.8,Média,ID,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+1092,3.6,4.333333333333333,3.8333333333333335,3.8,4.75,3.2,4.0,3.0,4.0,4.0,Alta,ID,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+1093,3.4,3.6666666666666665,3.0,3.6,2.0,3.2,3.75,3.6,3.8,4.0,Alta,ID,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1094,1.0,1.8333333333333333,1.6666666666666667,1.2,1.0,2.2,1.25,1.8,1.4,1.8,Média,ID,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+1095,4.0,3.3333333333333335,4.0,3.2,2.75,3.4,3.75,3.6,3.8,2.6,Alta,LT,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1096,3.8,4.0,3.8333333333333335,3.8,4.0,2.4,3.5,4.0,3.4,4.2,Média,ID,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+1097,3.6,3.6666666666666665,3.5,3.4,3.25,3.6,4.0,4.666666666666667,3.8,4.2,Alta,ID,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 4
+1098,2.0,2.6666666666666665,2.1666666666666665,2.0,2.0,2.0,2.0,2.0,2.0,2.0,Baixa,ID,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+1099,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,Alta,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+1100,4.0,3.8333333333333335,3.5,3.4,3.5,3.0,4.0,4.2,4.0,4.8,Média,LT,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+1101,4.0,4.0,4.166666666666667,4.0,4.25,3.6,4.666666666666667,3.5,3.0,4.0,Alta,ID,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+1102,2.4,2.5,2.8333333333333335,3.0,2.5,2.0,3.0,2.8,2.6,3.0,Baixa,ID,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+1103,3.6,3.5,3.5,3.8,3.5,2.2,3.25,4.2,3.0,4.0,Média,ID,Perfil 2,Moderados,Perfil 3,Perfil 2,Perfil 4
+1104,4.0,4.5,4.333333333333333,3.6,3.5,3.0,3.75,4.2,4.2,5.0,Média,ID,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+1105,4.4,4.333333333333333,4.166666666666667,4.4,5.0,1.6,5.0,4.333333333333333,4.2,4.8,Baixa,LT,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1106,3.4,3.8333333333333335,3.3333333333333335,3.2,4.0,3.0,3.0,3.2,3.2,3.8,Média,ID,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1107,3.8,4.0,4.0,4.0,4.0,2.8,2.0,3.4,2.6,3.0,Média,ID,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 2
+1108,5.0,5.0,4.666666666666667,4.6,5.0,4.4,4.75,4.4,2.6,4.8,Alta,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+1109,4.4,5.0,5.0,5.0,4.75,1.2,4.25,5.0,4.6,5.0,Baixa,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1110,4.2,3.5,4.666666666666667,3.2,4.25,3.8,4.0,3.8,3.8,3.6,Alta,ID,Perfil 1,Moderados,Perfil 2,Perfil 5,Perfil 6
+1111,4.6,4.5,5.0,4.8,4.25,4.4,5.0,4.8,4.4,4.6,Alta,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+1112,4.2,4.166666666666667,4.5,4.6,3.75,2.2,4.0,3.6,4.2,3.8,Média,ID,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 1,Perfil 1
+1113,4.8,4.833333333333333,4.5,4.2,4.5,1.0,3.75,4.0,3.8,4.2,Baixa,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1114,4.2,4.833333333333333,3.6666666666666665,4.0,4.0,1.6,5.0,4.4,5.0,3.8,Baixa,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1115,1.6,1.3333333333333333,1.3333333333333333,1.6,1.5,1.6,1.75,1.6,1.6,1.4,Baixa,ID,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 5
+1116,5.0,4.333333333333333,5.0,5.0,5.0,2.8,4.25,4.666666666666667,3.4,4.0,Média,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1117,5.0,5.0,5.0,5.0,5.0,3.2,4.25,4.0,3.8,4.4,Alta,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1118,4.6,4.5,4.833333333333333,3.6,5.0,1.4,4.25,4.4,4.0,4.4,Baixa,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1119,4.6,4.833333333333333,4.666666666666667,4.8,4.75,1.4,4.25,4.4,4.0,4.4,Baixa,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1120,4.0,4.0,3.6666666666666665,3.8,4.0,3.0,4.0,4.0,4.0,4.0,Média,ID,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+1121,5.0,5.0,5.0,5.0,5.0,4.0,4.0,4.2,4.0,4.0,Alta,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+1122,4.0,4.166666666666667,3.3333333333333335,3.6,3.75,3.2,3.5,2.8,3.0,3.4,Alta,ID,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1123,4.2,5.0,4.333333333333333,5.0,5.0,1.2,3.0,3.6,3.2,3.75,Baixa,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1124,4.0,4.5,3.8333333333333335,3.0,3.25,1.4,3.0,3.2,3.4,3.6,Baixa,LT,Perfil 2,Moderados,Perfil 2,Perfil 2,Perfil 2
+1125,5.0,5.0,5.0,4.8,5.0,4.2,5.0,3.658333333333333,5.0,5.0,Alta,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+1126,4.4,4.333333333333333,4.5,4.0,4.5,2.4,3.25,3.4,3.4,3.8,Média,ID,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+1127,4.4,4.666666666666667,4.0,4.0,3.0,2.4,2.75,3.0,3.8,3.8,Média,ID,Perfil 1,Moderados,Perfil 2,Perfil 2,Perfil 2
+1128,3.8,3.5,3.8333333333333335,3.2,3.5,3.2,4.0,4.0,3.4,4.0,Alta,ID,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1129,4.4,4.166666666666667,4.333333333333333,3.8,3.5,2.6,3.5,4.0,3.6,4.0,Média,ID,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+1130,5.0,4.5,4.0,4.0,3.75,4.2,2.5,2.6,4.4,4.4,Alta,ID,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+1131,3.8,4.0,3.6666666666666665,3.4,3.0,4.0,3.5,3.4,3.0,4.0,Alta,LT,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1132,4.6,4.666666666666667,4.333333333333333,3.6,4.75,2.8,4.5,4.4,4.2,4.4,Média,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 6
+1133,4.2,4.5,4.166666666666667,3.8,3.75,3.2,4.5,4.8,3.2,4.2,Alta,ID,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+1134,4.4,4.666666666666667,4.333333333333333,3.6,3.75,3.0,3.5,3.6,3.6,4.4,Média,LT,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+1135,5.0,4.333333333333333,4.5,4.0,4.25,2.8,4.25,4.6,3.6,4.0,Média,LT,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 6
+1136,4.6,5.0,5.0,5.0,5.0,3.2,5.0,5.0,5.0,5.0,Alta,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1137,4.2,3.6666666666666665,3.3333333333333335,3.4,3.25,3.0,3.5,3.2,3.2,4.2,Média,LT,Perfil 2,Moderados,Perfil 3,Perfil 3,Perfil 4
+1138,5.0,5.0,5.0,5.0,4.25,1.0,3.6666666666666665,4.0,4.4,5.0,Baixa,LT,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1139,4.2,4.0,4.333333333333333,3.6,4.0,2.2,3.75,3.8,3.6,4.4,Média,ID,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+1140,4.2,4.0,4.5,4.0,4.0,2.6,5.0,3.8,4.2,4.0,Média,ID,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 5,Perfil 6
+1141,4.2,4.333333333333333,4.5,4.0,4.25,1.8,3.6666666666666665,4.0,3.6,4.8,Baixa,LT,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1142,4.2,2.8333333333333335,4.0,2.6,3.5,5.0,3.0,1.0,3.0,3.0,Alta,LT,Perfil 2,Ansiosos e Resistentes,Perfil 4,Perfil 4,Perfil 3
+1143,4.6,4.666666666666667,4.5,3.8,3.75,1.6,3.0,4.0,3.6,4.8,Baixa,LT,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 2,Perfil 2
+1144,5.0,5.0,5.0,5.0,5.0,5.0,4.5,1.0,3.0,2.6,Alta,LT,Perfil 1,Confiantes e Engajados,Perfil 2,Perfil 5,Perfil 6
+1146,4.6,5.0,4.666666666666667,4.0,4.25,1.2,5.0,5.0,4.8,5.0,Baixa,UA,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1
+1147,5.0,4.333333333333333,4.666666666666667,4.0,4.5,1.4,4.25,4.4,4.8,4.0,Baixa,UA,Perfil 1,Confiantes e Engajados,Perfil 1,Perfil 1,Perfil 1

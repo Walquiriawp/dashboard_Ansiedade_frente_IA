@@ -1,0 +1,7 @@
+# só para regenerar os dados com prepare_data.py
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+xgboost>=2.0
+shap>=0.45

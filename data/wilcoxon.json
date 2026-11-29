@@ -1,0 +1,26 @@
+{
+ "fonte": "Notebook (Colab), células 45 a 47",
+ "wilcoxon": [
+  {
+   "modelo": "Regressão Logística",
+   "W": 6.0,
+   "p": 0.8125
+  },
+  {
+   "modelo": "k-NN",
+   "W": 2.0,
+   "p": 0.1875
+  },
+  {
+   "modelo": "SVM",
+   "W": 2.0,
+   "p": 0.1875
+  },
+  {
+   "modelo": "XGBoost",
+   "W": 3.0,
+   "p": 0.3125
+  }
+ ],
+ "p_minimo_possivel": 0.0625
+}
