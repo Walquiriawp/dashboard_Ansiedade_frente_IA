@@ -35,6 +35,18 @@ No Debian ou Ubuntu, se o `venv` não existir: `sudo apt install python3-full`.
 O aplicativo só lê os arquivos da pasta `data/` e usa apenas Dash, Plotly, pandas e NumPy.
 Não treina modelos ao abrir.
 
+## Publicar online (Railway)
+
+O projeto traz um `Procfile` com o comando de produção (`gunicorn app:server`, escutando a porta que a plataforma define em `$PORT`).
+O comando foi testado localmente; **a publicação no Railway em si não foi testada**.
+
+1. Coloque a pasta do projeto em um repositório no GitHub (com `data/`, `assets/`, `Procfile` e `requirements.txt`).
+2. No Railway: New Project, Deploy from GitHub repo, e escolha o repositório. A plataforma detecta o Python pelo `requirements.txt`.
+3. Em Settings, Networking, gere um domínio público.
+4. Não são necessárias variáveis de ambiente.
+
+Confira na documentação do Railway as condições atuais do plano gratuito e a versão de Python usada.
+
 ## Páginas
 
 | Página | Conteúdo |
